@@ -1,4 +1,5 @@
 <meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -302,7 +303,6 @@ details.reveal[open]{padding-bottom:12px}
 <div id="errBar" class="warnbar" hidden></div>
 
 <header class="hero">
-<meta name="robots" content="noindex, nofollow, noarchive">
   <canvas id="heroCv" aria-hidden="true"></canvas>
   <div class="hero-mask"></div>
   <div class="hero-txt">
@@ -479,7 +479,7 @@ details.reveal[open]{padding-bottom:12px}
   <div class="card alltag">
     <span class="tag">Brücke</span>
     <h3>Schritt 2: Auch elektrische Ströme erzeugen Magnetfelder</h3>
-    <p>1820 bemerkte Hans Christian Ørsted, dass eine Kompassnadel neben einem Draht ausschlägt, sobald Strom fließt. Ein Magnetfeld entsteht also nicht nur durch Dauermagnete, sondern durch <b>jede bewegte Ladung</b>. Beim <b>geraden Leiter</b> gibt es keine Pole: Die Feldlinien sind konzentrische <b>Kreise</b> um den Draht, nach außen werden sie lockerer, das Feld wird schwächer. Ihre Richtung liefert die <b>Rechte-Faust-Regel</b>: Daumen in technische Stromrichtung, die gekrümmten Finger zeigen die Feldrichtung. Kehrt man den Strom um, drehen sich alle Kompassnadeln um. In der Simulation unten startest du deshalb mit „Gerader Leiter“ und wickelst ihn danach zur Spule auf. Vergleiche das Spulenfeld mit dem Stabmagneten oben!</p>
+    <p>1820 bemerkte Hans Christian Ørsted, dass eine Kompassnadel neben einem Draht ausschlägt, sobald Strom fließt. Ein Magnetfeld entsteht also nicht nur durch Dauermagnete, sondern durch <b>jede bewegte Ladung</b>. Beim <b>geraden Leiter</b> gibt es keine Pole: Die Feldlinien sind konzentrische <b>Kreise</b> um den Draht, nach außen werden sie lockerer, das Feld wird schwächer. Ihre Richtung liefert die <b>Linke-Faust-Regel</b>: Daumen der linken Hand in Bewegungsrichtung der Elektronen (physikalische Stromrichtung), die gekrümmten Finger zeigen die Feldrichtung. Kehrt man die Elektronenbewegung um, drehen sich alle Kompassnadeln um. In der Simulation unten startest du deshalb mit „Gerader Leiter“ und wickelst ihn danach zur Spule auf. Vergleiche das Spulenfeld mit dem Stabmagneten oben!</p>
   </div>
 
   <div class="card impuls poe" data-poe="m4"></div>
@@ -492,12 +492,34 @@ details.reveal[open]{padding-bottom:12px}
     <div class="legend" data-legend></div>
   </div>
 
+  <div class="card impuls">
+    <span class="tag">Virtuelles Experiment · Arbeitsblatt AB 03</span>
+    <h3>Magnetfeld einer Spule: Miss die Flussdichte mit Teslameter und Hallsonde</h3>
+    <p>Hier baust du den Versuch aus dem Arbeitsblatt <b>AB 03</b> mit Geräten auf: Eine Spule liegt im Stromkreis mit Netzgerät und Amperemeter. Eine Hallsonde misst die Flussdichte auf der Spulenachse, das Teslameter zeigt sie an.</p>
+    <ol>
+      <li><b>Verkabeln:</b> Lege drei Kabel von Buchse zu Buchse (Netzgerät → Amperemeter → Spule → Netzgerät, das Amperemeter in Reihe) und schalte das Netzgerät ein. Erst danach erscheinen die Regler.</li>
+      <li><b>Nullen:</b> Das Teslameter misst auch das Erdfeld. Stelle \(I = 0\) ein und drücke „Teslameter nullen“.</li>
+      <li>Miss \(B\) in der Spulenmitte für mindestens fünf Stromstärken. Was fällt dir am B-I-Diagramm auf?</li>
+      <li>Untersuche, wovon \(B\) abhängt: Windungszahl \(n\), Länge \(\ell\) und ein anderer <b>Durchmesser</b> der Spule. Verschiebe die Sonde auch zum Rand und aus der Spule heraus.</li>
+      <li>Vertausche die beiden Kabel an der Spule. Was zeigt das Teslameter jetzt, und wo liegt der Nordpol? Prüfe mit „Pole der Spule zeigen“.</li>
+    </ol>
+  </div>
+
+  <div class="stage" data-stage="m4v">
+    <div class="stage-grid">
+      <div class="canvas-wrap" data-canvas><canvas></canvas><div class="readout" data-readout></div><span class="hint">Kabel ziehen: von Buchse zu Buchse</span></div>
+      <div class="panel" data-panel></div>
+    </div>
+    <div class="legend" data-legend></div>
+    <div class="mtab" id="m4vtab"></div>
+  </div>
+
   <div class="card merk">
     <span class="tag">Sicherung</span>
     <h3>Das musst du behalten</h3>
     <ul>
       <li>Magnetische Feldlinien sind <b>geschlossen</b>. Sie haben weder Anfang noch Ende. Außerhalb eines Magneten laufen sie vom Nordpol zum Südpol, innen weiter zum Nordpol.</li>
-      <li><b>Rechte-Faust-Regel:</b> Zeigt der Daumen der rechten Hand in die technische Stromrichtung (von \(+\) nach \(-\)), zeigen die gekrümmten Finger die Richtung der Feldlinien.</li>
+      <li><b>Linke-Faust-Regel:</b> Zeigt der Daumen der linken Hand in die Bewegungsrichtung der Elektronen (physikalische Stromrichtung, von \(-\) nach \(+\)), zeigen die gekrümmten Finger die Richtung der Feldlinien.</li>
       <li>Die Stärke des Feldes gibt die <b>magnetische Flussdichte</b> \(B\) an, gemessen mit der Hallsonde. Einheit: \( 1\,\mathrm{T} = 1\,\mathrm{Tesla} = 1\,\tfrac{\mathrm{N}}{\mathrm{A\,m}} \). Erdfeld etwa \(50\,\mu\mathrm{T}\), Schulspule einige \(\mathrm{mT}\).</li>
       <li><b>Lange Spule</b> (Länge \(\ell\) groß gegen Durchmesser): Innen ist das Feld homogen und
         \[ B = \mu_0\cdot\frac{n\cdot I}{\ell} \qquad \mu_0 = 1{,}257\cdot10^{-6}\,\tfrac{\mathrm{V\,s}}{\mathrm{A\,m}} \]
@@ -541,7 +563,7 @@ details.reveal[open]{padding-bottom:12px}
 
   <div class="stage" data-stage="m5">
     <div class="stage-grid">
-      <div class="canvas-wrap" data-canvas><canvas></canvas><div class="readout" data-readout></div><span class="hint">Leiter von vorn gesehen · ⊙ Strom aus der Ebene, ⊗ in die Ebene</span></div>
+      <div class="canvas-wrap" data-canvas><canvas></canvas><div class="readout" data-readout></div><span class="hint">Leiter von vorn gesehen · ⊙ Elektronen aus der Ebene, ⊗ in die Ebene</span></div>
       <div class="panel" data-panel></div>
     </div>
     <div class="legend" data-legend></div>
@@ -557,10 +579,53 @@ details.reveal[open]{padding-bottom:12px}
       <li><b>Lorentzkraft</b> auf eine Ladung \(q\), die sich mit \(v\) senkrecht zu \(B\) bewegt:
         \[ F_L = q\cdot v\cdot B \]
         Herleitung: \(N\) Ladungen durchlaufen den Leiter in der Zeit \(t\), also \( I = \frac{N\,q}{t} \) und \( \ell = v\cdot t \). Dann ist \( F = I\,\ell\,B = N\cdot q\,v\,B \).</li>
-      <li><b>Drei-Finger-Regel (UVW) der rechten Hand</b> für positive Ladungen bzw. die technische Stromrichtung: Daumen = <b>U</b>rsache (Bewegung bzw. Strom), Zeigefinger = <b>V</b>ermittlung (\(B\), von N nach S), Mittelfinger = <b>W</b>irkung (Kraft). Für Elektronen nimmst du die <b>linke</b> Hand.</li>
+      <li><b>Linke-Hand-Regel (UVW)</b> für die <b>physikalische Stromrichtung</b>, also die Bewegung der Elektronen: Daumen = <b>U</b>rsache (Bewegung der Elektronen), Zeigefinger = <b>V</b>ermittlung (\(B\), von N nach S), Mittelfinger = <b>W</b>irkung (Kraft). Für ein positiv geladenes Teilchen (zum Beispiel ein Proton) nimmst du dagegen die <b>rechte</b> Hand.</li>
+      <li><b>Physikalische Stromrichtung:</b> In einem Metalldraht bewegen sich die Elektronen von \(-\) nach \(+\). Ihre Bewegung ist die Ursache der Kraft, deshalb benutzt du in diesem Kapitel immer die Bewegungsrichtung der Elektronen und die linke Hand.</li>
+      <li><b>Der Querschnitt spielt keine Rolle:</b> In \(F = I\cdot\ell\cdot B\) kommt nur die Länge \(\ell\) im Feld vor, nicht die Dicke des Drahtes. Ein dicker Draht enthält mehr Elektronen, aber bei gleicher Stromstärke driftet jedes langsamer. Probiere im Versuch den Regler „Drahtdurchmesser“ aus.</li>
       <li>Die Lorentzkraft steht immer <b>senkrecht</b> auf \(v\) und auf \(B\). Sie ändert die Richtung, aber nicht den Betrag der Geschwindigkeit, und verrichtet deshalb keine Arbeit.</li>
       <li><b>Feldbild:</b> Das Kreisfeld des Leiters überlagert sich mit dem Magnetfeld. Auf einer Seite verstärken sich die Felder, auf der anderen schwächen sie sich. Der Leiter wird zur Seite des schwächeren Feldes gedrückt.</li>
     </ul>
+  </div>
+
+  <div class="card merk">
+    <span class="tag">Richtungsregel</span>
+    <h3>Die Linke-Hand-Regel für die Bewegung der Elektronen</h3>
+    <ul>
+      <li>Im Metalldraht bewegen sich die <b>Elektronen</b> von \(-\) nach \(+\). Das ist die <b>physikalische Stromrichtung</b>. Dafür gilt die <b>linke Hand</b>.</li>
+      <li>Daumen = Ursache (Bewegung der Elektronen), Zeigefinger = Magnetfeld \(B\) (von N nach S), Mittelfinger = Kraft \(F\).</li>
+      <li>Drehe die Hand so, dass Daumen und Zeigefinger zur Aufgabe passen: Der Mittelfinger zeigt dann immer die Kraftrichtung. Wenn sich die Elektronen umkehren oder das Feld umkehrt, dreht sich die Kraft um.</li>
+      <li>Warum die linke Hand? Elektronen sind negativ geladen. Für positive Ladungen würde die Kraft in die Gegenrichtung zeigen, dafür nimmt man die rechte Hand.</li>
+    </ul>
+    <p>Stelle unten die Bewegung der Elektronen und die Feldrichtung ein und halte deine eigene linke Hand genauso.</p>
+  </div>
+
+  <div class="stage" data-stage="m5h">
+    <div class="stage-grid">
+      <div class="canvas-wrap" data-canvas><canvas></canvas><div class="readout" data-readout></div></div>
+      <div class="panel" data-panel></div>
+    </div>
+    <div class="legend" data-legend></div>
+  </div>
+
+  <div class="card impuls">
+    <span class="tag">Virtuelles Experiment · Arbeitsblatt AB 04</span>
+    <h3>Stromwaage: Miss die Flussdichte eines Hufeisenmagneten</h3>
+    <p>Hier baust du den Versuch aus dem Arbeitsblatt <b>AB 04</b> mit Geräten auf. Ein Leiterstück hängt im Feld eines Hufeisenmagneten, der auf einer Waage steht. Fließt Strom, drückt die Lorentzkraft den Leiter zur Seite, und nach Newton 3 wirkt dieselbe Kraft in Gegenrichtung auf den Magneten. Die Waage zeigt die Kraft als scheinbare Massenänderung \(\Delta m\) an.</p>
+    <ol>
+      <li><b>Verkabeln:</b> Lege drei Kabel von Buchse zu Buchse (Netzgerät → Amperemeter → Leiterstück → Netzgerät, das Amperemeter in Reihe) und schalte das Netzgerät ein. Erst danach erscheinen die Regler.</li>
+      <li>Erhöhe die Stromstärke in Schritten und drücke jedes Mal „Messwert in die Tabelle“. Notiere mindestens fünf Werte.</li>
+      <li>Berechne aus \(\Delta m\) die Kraft \(F = \Delta m\cdot g\) und daraus die Flussdichte \(B = \frac{F}{I\cdot\ell}\). Prüfe mit „Auswertung zeigen“ und mit dem Teslameter.</li>
+      <li>Untersuche, was sich ändert und was nicht: andere Länge \(\ell\), anderer Magnet, vertauschte Kabel am Leiterstück (die Stromrichtung kehrt sich um) und ein <b>anderer Drahtdurchmesser</b>. Warum zeigt die Waage bei dickerem Draht denselben Wert?</li>
+    </ol>
+  </div>
+
+  <div class="stage" data-stage="m5v">
+    <div class="stage-grid">
+      <div class="canvas-wrap" data-canvas><canvas></canvas><div class="readout" data-readout></div><span class="hint">Kabel ziehen: von Buchse zu Buchse</span></div>
+      <div class="panel" data-panel></div>
+    </div>
+    <div class="legend" data-legend></div>
+    <div class="mtab" id="m5vtab"></div>
   </div>
 
   <div class="card warnc">
@@ -580,7 +645,7 @@ details.reveal[open]{padding-bottom:12px}
 
   <div class="tasks">
     <div class="modhead"><p class="eyebrow">Aufgaben</p><h2>Selbst überprüfen</h2><div class="rule"></div>
-      <p class="lead">Die Richtungsaufgaben werden bei „Noch einmal“ neu gemischt: Übe die Drei-Finger-Regel, bis sie sitzt.</p></div>
+      <p class="lead">Die Richtungsaufgaben werden bei „Noch einmal“ neu gemischt: Übe die Linke-Hand-Regel, bis sie sitzt.</p></div>
     <div class="tlist" data-mtasks="m5"></div>
   </div>
   <div class="check" data-check="m5"></div>
@@ -1810,22 +1875,23 @@ var M4 = {
     { g: 'Strom', items: [
       { t: 'range', k: 'I', nm: 'Stromstärke I', min: 0.5, max: 5, step: 0.1, val: 2, fmt: function (v) { return nf(v, 1) + ' A'; }, show: function (s) { return s.v.mode === 'spule'; } },
       { t: 'range', k: 'IL', nm: 'Stromstärke I', min: 1, max: 20, step: 1, val: 10, fmt: function (v) { return v + ' A'; }, show: function (s) { return s.v.mode === 'leiter'; } },
-      { t: 'seg', k: 'dir', nm: 'Stromrichtung', val: 1, opts: [[1, 'oben ⊙ / unten ⊗'], [-1, 'oben ⊗ / unten ⊙']], show: function (s) { return s.v.mode === 'spule'; } },
-      { t: 'seg', k: 'dirL', nm: 'Stromrichtung', val: 1, opts: [[1, '⊙ aus der Ebene'], [-1, '⊗ in die Ebene']], show: function (s) { return s.v.mode === 'leiter'; } }] },
+      { t: 'seg', k: 'dir', nm: 'Bewegung der Elektronen (− → +)', val: 1, opts: [[1, 'oben ⊗ / unten ⊙'], [-1, 'oben ⊙ / unten ⊗']], show: function (s) { return s.v.mode === 'spule'; } },
+      { t: 'seg', k: 'dirL', nm: 'Bewegung der Elektronen (− → +)', val: 1, opts: [[1, '⊗ in die Ebene'], [-1, '⊙ aus der Ebene']], show: function (s) { return s.v.mode === 'leiter'; } }] },
     { id: 'gsp', g: 'Spule', show: function (s) { return s.v.mode === 'spule'; }, items: [
       { t: 'range', k: 'n', nm: 'Windungszahl n', min: 100, max: 1000, step: 50, val: 500, fmt: function (v) { return v; } },
-      { t: 'range', k: 'l', nm: 'Spulenlänge ℓ', min: 12, max: 36, step: 1, val: 15, fmt: function (v) { return v + ' cm'; } }] },
+      { t: 'range', k: 'l', nm: 'Spulenlänge ℓ', min: 12, max: 36, step: 1, val: 15, fmt: function (v) { return v + ' cm'; } },
+      { t: 'range', k: 'dia', nm: 'Spulendurchmesser d (Querschnitt)', min: 2, max: 6, step: 0.5, val: 4, fmt: function (v) { return nf(v, 1) + ' cm'; } }] },
     { g: 'Anzeige', items: [{ t: 'chip', k: 'komp', nm: 'Kompassnadeln', val: true }] }
   ],
-  legend: [['l', COL.bfl, 'magnetische Feldlinien'], ['sw', COL.north, 'Nordende der Nadel'], ['sw', COL.south, 'Südende der Nadel'], ['sw', COL.probe, 'Hallsonde H']],
-  init: function (s) { s.Hp = s.v.mode === 'spule' ? { x: 0, y: 0 } : { x: 3, y: 2 }; },
+  legend: [['l', COL.bfl, 'magnetische Feldlinien'], ['sw', COL.neg, 'Elektronen (Bewegungsrichtung)'], ['sw', COL.north, 'Nordende der Nadel'], ['sw', COL.south, 'Südende der Nadel'], ['sw', COL.probe, 'Hallsonde H']],
+  init: function (s) { s.Hp =s.v.mode === 'spule' ? { x: 0, y: 0 } : { x: 3, y: 2 }; },
   layout: function (s) { var ww = s.v.mode === 'spule' ? 44 : 24; s.sc = s.W / ww; s.ox = s.W / 2; s.oy = s.H / 2; s.wh = s.H / s.sc; s.built = false; },
   change: function (s, k) { if (k === 'mode') { M4.layout(s); s.Hp = s.v.mode === 'spule' ? { x: 0, y: 0 } : { x: 3, y: 2 }; } s.built = false; },
   wires: function (s) {
     var w = [];
     if (s.v.mode === 'leiter') { w.push({ x: 0, y: 0, s: s.v.dirL * s.v.IL }); return w; }
     var m = Math.max(2, Math.round(s.v.n / 50)), l = s.v.l, I = s.v.I * s.v.dir;
-    for (var i = 0; i < m; i++) { var x = -l / 2 + (i + 0.5) * l / m; w.push({ x: x, y: COIL_R, s: I }); w.push({ x: x, y: -COIL_R, s: -I }); }
+    for (var i = 0; i < m; i++) { var x = -l / 2 + (i + 0.5) * l / m; w.push({ x: x, y: s.v.dia / 2, s: I }); w.push({ x: x, y: -s.v.dia / 2, s: -I }); }
     return w;
   },
   Araw: function (s, x, y) { var a = 0; for (var i = 0; i < s.w.length; i++) { var q = s.w[i], dx = x - q.x, dy = y - q.y, r2 = dx * dx + dy * dy; if (r2 < 0.04) r2 = 0.04; a -= q.s * 0.5 * Math.log(r2); } return a; },
@@ -1841,7 +1907,7 @@ var M4 = {
       var Bid = MU0 * s.v.n * s.v.I / (s.v.l * 0.01), b0 = M4.Braw(s, 0, 0);
       s.kB = Bid / Math.abs(b0[0]); s.Bid = Bid;
       /* gleichmaessiger Linienabstand im homogenen Inneren: Steigung von A aus dem mittleren Bereich bestimmen */
-      var cnt = clamp(Math.round(Bid / 0.8e-3), 1, 40), A0 = M4.Araw(s, 0, 0), span = M4.Araw(s, 0, COIL_R / 2) - M4.Araw(s, 0, -COIL_R / 2), dA = 2 * span / cnt, Ab = A0 - cnt / 2 * dA;
+      var cnt = clamp(Math.round(Bid / 0.8e-3), 1, 40), A0 = M4.Araw(s, 0, 0), span = M4.Araw(s, 0, s.v.dia / 4) - M4.Araw(s, 0, -s.v.dia / 4), dA = 2 * span / cnt, Ab = A0 - cnt / 2 * dA;
       var g = LOWPOW ? 6 : 4, nx = Math.ceil(s.W / g) + 1, ny = Math.ceil(s.H / g) + 1, F = new Float32Array(nx * ny);
       for (var j = 0; j < ny; j++) for (var i = 0; i < nx; i++) { var w = pxw(s, i * g, j * g); F[j * nx + i] = M4.Araw(s, w[0], w[1]); }
       var segs = [];
@@ -1876,10 +1942,10 @@ var M4 = {
         }
       });
       /* Spulenkoerper */
-      var a = wpx(s, -s.v.l / 2 - 0.4, COIL_R + 0.5), b2 = wpx(s, s.v.l / 2 + 0.4, COIL_R - 0.5);
+      var CR = s.v.dia / 2, a = wpx(s, -s.v.l / 2 - 0.4, CR + 0.5), b2 = wpx(s, s.v.l / 2 + 0.4, CR - 0.5);
       c.fillStyle = 'rgba(183,198,216,.08)'; c.fillRect(a[0], a[1], b2[0] - a[0], b2[1] - a[1]);
-      var a2 = wpx(s, -s.v.l / 2 - 0.4, -COIL_R + 0.5), b3 = wpx(s, s.v.l / 2 + 0.4, -COIL_R - 0.5); c.fillRect(a2[0], a2[1], b3[0] - a2[0], b3[1] - a2[1]);
-      s.w.forEach(function (q) { var p = wpx(s, q.x, q.y), r = clamp(s.sc * 0.32, 3, 7); c.fillStyle = '#03050a'; c.beginPath(); c.arc(p[0], p[1], r, 0, 7); c.fill(); if (q.s > 0) symOut(c, p[0], p[1], r, '#e8a36a', 1.3); else symIn(c, p[0], p[1], r, '#e8a36a', 1.3); });
+      var a2 = wpx(s, -s.v.l / 2 - 0.4, -CR + 0.5), b3 = wpx(s, s.v.l / 2 + 0.4, -CR - 0.5); c.fillRect(a2[0], a2[1], b3[0] - a2[0], b3[1] - a2[1]);
+      s.w.forEach(function (q) { var p = wpx(s, q.x, q.y), r = clamp(s.sc * 0.32, 3, 7); c.fillStyle = '#03050a'; c.beginPath(); c.arc(p[0], p[1], r, 0, 7); c.fill(); if (q.s > 0) symIn(c, p[0], p[1], r, COL.neg, 1.3); else symOut(c, p[0], p[1], r, COL.neg, 1.3); });
       var nl = wpx(s, s.v.l / 2 + 1.6, 0), sl = wpx(s, -s.v.l / 2 - 1.6, 0), north = s.v.dir > 0;
       label(c, north ? 'N' : 'S', nl[0], nl[1], north ? COL.north : COL.south, 16, 'center'); label(c, north ? 'S' : 'N', sl[0], sl[1], north ? COL.south : COL.north, 16, 'center');
     } else {
@@ -1892,13 +1958,13 @@ var M4 = {
         for (i = 0; i < n; i++) { var ang = (i / n) * 2 * Math.PI - dirL * (ph / R); c.beginPath(); c.arc(o[0] + R * Math.cos(ang), o[1] + R * Math.sin(ang), 1.7, 0, 7); c.fill(); }
         r *= ratio; k++;
       }
-      c.fillStyle = '#2a1a0c'; c.beginPath(); c.arc(o[0], o[1], 12, 0, 7); c.fill();
-      if (dirL > 0) symOut(c, o[0], o[1], 12, '#e8a36a', 2); else symIn(c, o[0], o[1], 12, '#e8a36a', 2);
+      c.fillStyle = '#0b2236'; c.beginPath(); c.arc(o[0], o[1], 12, 0, 7); c.fill();
+      if (dirL > 0) symIn(c, o[0], o[1], 12, COL.neg, 2); else symOut(c, o[0], o[1], 12, COL.neg, 2);
     }
     if (s.v.komp) {
       var stp = sp ? 3.2 : 2.6, hw = s.W / s.sc / 2, hh = s.wh / 2;
       for (var y = -Math.floor(hh / stp) * stp; y <= hh; y += stp) for (var x = -Math.floor(hw / stp) * stp; x <= hw; x += stp) {
-        if (sp && Math.abs(Math.abs(y) - COIL_R) < 0.9 && Math.abs(x) < s.v.l / 2 + 0.9) continue;
+        if (sp && Math.abs(Math.abs(y) - s.v.dia / 2) < 0.9 && Math.abs(x) < s.v.l / 2 + 0.9) continue;
         if (!sp && Math.hypot(x, y) < 1.1) continue;
         M4.needle(s, c, x, y, Math.min(9, s.sc * 0.55));
       }
@@ -1917,6 +1983,7 @@ var M4 = {
       r.push(['Hallsonde: B', unitAuto(Bm, 'T'), '', 'hot']);
       r.push(['Rechnung μ₀·n·I/ℓ', unitAuto(s.Bid, 'T'), '', 'mag']);
       r.push(['Windungsdichte n/ℓ', nf(s.v.n / (s.v.l * 0.01), 0), 'pro m']);
+      r.push(['Querschnittsfläche A der Spule', nf(Math.PI * Math.pow(s.v.dia / 2, 2), 1), 'cm²', 'elec']);
     } else {
       r.push(['Hallsonde: B', unitAuto(Bm, 'T'), '', 'hot']);
       r.push(['Abstand r', nf(Math.hypot(s.Hp.x, s.Hp.y), 1), 'cm']);
@@ -2081,14 +2148,16 @@ var M5 = {
   ctl: [
     { g: 'Strom im Leiter', items: [
       { t: 'range', k: 'I', nm: 'Stromstärke I', min: 0, max: 10, step: 0.5, val: 5, fmt: function (v) { return nf(v, 1) + ' A'; } },
-      { t: 'seg', k: 'sI', nm: 'Stromrichtung', val: 1, opts: [[1, '⊙ aus der Ebene'], [-1, '⊗ in die Ebene']] }] },
+      { t: 'seg', k: 'sI', nm: 'Bewegung der Elektronen (− → +)', val: 1, opts: [[1, '⊗ in die Ebene'], [-1, '⊙ aus der Ebene']] }] },
     { g: 'Magnet', items: [
       { t: 'range', k: 'B', nm: 'Flussdichte B', min: 10, max: 200, step: 5, val: 100, fmt: function (v) { return v + ' mT'; } },
       { t: 'range', k: 'l', nm: 'Leiterlänge im Feld ℓ', min: 2, max: 10, step: 0.5, val: 5, fmt: function (v) { return nf(v, 1) + ' cm'; } },
       { t: 'seg', k: 'sM', nm: 'Pole', val: 1, opts: [[1, 'N oben'], [-1, 'S oben']] }] },
-    { g: 'Anzeige', items: [{ t: 'chip', k: 'sup', nm: 'Feldbild: Überlagerung', val: false }] }
+    { g: 'Leiter', items: [{ t: 'range', k: 'dw', nm: 'Drahtdurchmesser d (Querschnitt)', min: 0.5, max: 4, step: 0.5, val: 1, fmt: function (v) { return nf(v, 1) + ' mm'; } }] },
+    { g: 'Anzeige', items: [{ t: 'chip', k: 'sup', nm: 'Feldbild: Überlagerung', val: false },
+      { t: 'seg', k: 'hand', nm: 'Hand-Regel einblenden', val: 'aus', opts: [['aus', 'aus'], ['l', 'linke Hand']] }] }
   ],
-  legend: function (s) { var L = [['l', COL.bfl, 'Feldlinien'], ['l', COL.force, 'Kraft auf den Leiter'], ['sw', COL.north, 'Nordpol'], ['sw', COL.south, 'Südpol']]; if (s.v.sup) L.push(['l', COL.ink3, 'Kreisfeld zur Verdeutlichung verstärkt']); return L; },
+  legend: function (s) { var L = [['l', COL.bfl, 'Feldlinien'], ['l', COL.force, 'Kraft auf den Leiter'], ['sw', COL.north, 'Nordpol'], ['sw', COL.south, 'Südpol']]; L.push(['sw', COL.neg, 'Elektronen (Bewegungsrichtung)']); if (s.v.sup) L.push(['l', COL.ink3, 'Kreisfeld zur Verdeutlichung verstärkt']); return L; },
   init: function (s) { s.phi = 0; },
   layout: function (s) { s.sc = s.H / 17; s.ox = s.W / 2; s.oy = s.H * 0.54; s.built = false; },
   change: function (s) { s.built = false; },
@@ -2128,16 +2197,34 @@ var M5 = {
     else for (var x = -5.5; x <= 5.51; x += 1) { var p0 = wpx(s, x, 3.4), p1 = wpx(s, x, -3.4); c.beginPath(); c.moveTo(p0[0], p0[1]); c.lineTo(p1[0], p1[1]); c.stroke(); var m = wpx(s, x, sM > 0 ? -1.6 : 1.6); arrow(c, m[0], m[1] - sM * 7, m[0], m[1] + sM * 7, COL.bfl, 1.5, 7); }
     c.restore();
     /* Leiter */
-    c.fillStyle = '#5a3a1c'; c.beginPath(); c.arc(cp[0], cp[1], 13, 0, 7); c.fill();
-    c.strokeStyle = '#e8a36a'; c.lineWidth = 2; c.beginPath(); c.arc(cp[0], cp[1], 13, 0, 7); c.stroke();
-    if (s.v.I > 0) { if (s.v.sI > 0) symOut(c, cp[0], cp[1], 8, '#ffe2c4', 2); else symIn(c, cp[0], cp[1], 8, '#ffe2c4', 2); }
+    var wr = 8 + 2.2 * s.v.dw;   /* Drahtdicke nur gezeichnet: Die Kraft haengt nicht vom Querschnitt ab */
+    c.fillStyle = '#5a3a1c'; c.beginPath(); c.arc(cp[0], cp[1], wr, 0, 7); c.fill();
+    c.strokeStyle = '#e8a36a'; c.lineWidth = 2; c.beginPath(); c.arc(cp[0], cp[1], wr, 0, 7); c.stroke();
+    if (s.v.I > 0) {
+      /* technische Stromrichtung: Symbol laut Einstellung; physikalische Stromrichtung (Elektronen): entgegengesetzt, blau */
+      var ph = true, sy =ph ? -s.v.sI : s.v.sI, scol = ph ? COL.neg : '#ffe2c4';
+      if (ph) { c.fillStyle = '#0b2236'; c.beginPath(); c.arc(cp[0], cp[1], 10, 0, 7); c.fill(); c.strokeStyle = COL.neg; c.lineWidth = 1.5; c.stroke(); }
+      if (sy > 0) symOut(c, cp[0], cp[1], 8, scol, 2); else symIn(c, cp[0], cp[1], 8, scol, 2);
+      label(c, ph ? 'e⁻ ' + (sy > 0 ? '⊙ aus der Ebene' : '⊗ in die Ebene') : 'I ' + (sy > 0 ? '⊙ aus der Ebene' : '⊗ in die Ebene'), cp[0], cp[1] + 28, scol, 11, 'center');
+    }
     var F = M5.F(s), fl = clamp(Math.abs(F) / 0.025 * 60, 0, 150);
     if (fl > 2) arrow(c, cp[0] + Math.sign(F) * 16, cp[1], cp[0] + Math.sign(F) * (16 + fl), cp[1], COL.force, 3.5, 12);
     if (fl > 2) label(c, 'F', cp[0] + Math.sign(F) * (22 + fl), cp[1] - 14, COL.force, 13, 'center');
+    /* Hand-Regel als Einblendung links neben dem Magneten */
+    if (s.v.hand !== 'aus') {
+      var rh = s.v.hand === 'r', hw = clamp(W * 0.25, 130, 230), hh = hw * 1.2, hx = 6, hy = Math.max(6, H * 0.5 - hh / 2);
+      roundRect(c, hx, hy, hw, hh, 10); c.fillStyle = 'rgba(6,10,18,.93)'; c.fill(); c.strokeStyle = rh ? COL.pos : COL.neg; c.lineWidth = 1.2; c.stroke();
+      c.save(); roundRect(c, hx, hy, hw, hh, 10); c.clip();
+      if (s.v.I > 0) M5H.hand(s, c, hx + hw / 2, hy + hh * 0.54, hw / 15.5, rh, { d: s.v.sI > 0 ? 4 : 5, b: sM > 0 ? 3 : 2, wob: false, mini: true });
+      else label(c, 'kein Strom: keine Kraft', hx + hw / 2, hy + hh / 2, COL.ink2, 11, 'center');
+      label(c, rh ? 'RECHTE HAND' : 'LINKE HAND', hx + 9, hy + 13, rh ? COL.pos : COL.neg, 10, 'left');
+      label(c, rh ? 'technische Stromrichtung' : 'Elektronenbewegung', hx + 9, hy + 27, COL.ink2, 9, 'left');
+      c.restore();
+    }
   },
   read: function (s) {
     var F = M5.F(s);
-    return [['Kraft F = I·ℓ·B', unitAuto(Math.abs(F), 'N'), '', 'warn'], ['Richtung', Math.abs(F) < 1e-9 ? 'keine Kraft' : F > 0 ? 'nach rechts' : 'nach links', ''], ['Auslenkwinkel (überhöht)', nf(Math.abs(s.phi) * 180 / Math.PI, 1), '°']];
+    return [['Kraft F = I·ℓ·B', unitAuto(Math.abs(F), 'N'), '', 'warn'], ['Richtung', Math.abs(F) < 1e-9 ? 'keine Kraft' : F > 0 ? 'nach rechts' : 'nach links', ''], ['Auslenkwinkel (überhöht)', nf(Math.abs(s.phi) * 180 / Math.PI, 1), '°']].concat(s.v.I > 0 ? [['Elektronen bewegen sich',s.v.sI > 0 ? '⊗ in die Ebene' : '⊙ aus der Ebene', '', 'elec']] : []).concat([['Querschnittsfläche A des Drahtes', nf(Math.PI * Math.pow(s.v.dw / 2, 2), 2), 'mm²', 'elec']]);
   }
 };
 
@@ -2147,6 +2234,615 @@ var M5 = {
    Messmarken fuer den Durchmesser bei 4, 6, 8, 10 cm. B = k * I (k = 0,70 mT/A).
    ===================================================================== */
 var MARKS = [4, 6, 8, 10];
+/* =====================================================================
+   MODUL 4, Hand-Regeln: einfache 3D-Hand aus Kapseln. U = Daumen, V = Zeigefinger,
+   W = Mittelfinger. Rechte Hand: U = technische Stromrichtung, W = U x V.
+   Linke Hand: U = Elektronenbewegung (entgegengesetzt), W = V x U. Gleiche Kraft.
+   ===================================================================== */
+var HDIR = [[1, 0, 0], [-1, 0, 0], [0, 1, 0], [0, -1, 0], [0, 0, 1], [0, 0, -1]];
+var HNAME = ['nach rechts', 'nach links', 'nach oben', 'nach unten', 'aus der Ebene heraus ⊙', 'in die Ebene hinein ⊗'];
+var HOPT = [[0, '→'], [1, '←'], [2, '↑'], [3, '↓'], [4, '⊙'], [5, '⊗']];
+/* Elektronenbewegung = Gegenrichtung zum intern gespeicherten Wert d: Beschriftung entsprechend vertauscht */
+var HOPT_E = [[0, '←'], [1, '→'], [2, '↓'], [3, '↑'], [4, '⊗'], [5, '⊙']];
+var M5H = {
+  roStrip: true,
+  aspect: function (s, W) { return s.v.view === 'both' && W < 620 ? 1.25 : 0.56; },
+  ctl: [
+    { g: 'Bewegung der Elektronen (− → +)', items: [{ t: 'seg', k: 'd', val: 0, opts: HOPT_E }] },
+    { g: 'Magnetfeld B (von N nach S)', items: [{ t: 'seg', k: 'b', val: 2, opts: HOPT }] },
+    { g: 'Anzeige', items: [{ t: 'chip', k: 'wob', nm: 'Ansicht leicht schwenken', val: true }] }
+  ],
+  legend: [['l', COL.neg, 'Bewegung der Elektronen (Daumen)'],['l', COL.bfl, 'Magnetfeld B (Zeigefinger)'], ['l', COL.force, 'Kraft F (Mittelfinger)']],
+  change: function (s, k) { if (k === 'view') s.resize(); },
+  fdir: function (s) { var a = HDIR[s.v.d], b = HDIR[s.v.b], f = [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]]; for (var i = 0; i < 6; i++) if (HDIR[i][0] === f[0] && HDIR[i][1] === f[1] && HDIR[i][2] === f[2]) return i; return -1; },
+  fdirOf: function (dI, bI) { var a = HDIR[dI], b = HDIR[bI], f = [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]]; for (var i = 0; i < 6; i++) if (HDIR[i][0] === f[0] && HDIR[i][1] === f[1] && HDIR[i][2] === f[2]) return i; return -1; },
+  /* Hand mit Fingergliedern, Naegeln, Handlinien und Schattierung. o: {d, b, wob, mini} ueberschreibt die Regler (fuer die Leiterschaukel). */
+  hand: function (s, c, cx, cy, u, right, o) {
+    o = o || {};
+    var dI = o.d != null ? o.d : s.v.d, bI = o.b != null ? o.b : s.v.b, wob = o.wob != null ? o.wob : s.v.wob, mini = !!o.mini;
+    var d = HDIR[dI], b = HDIR[bI], fi = M5H.fdirOf(dI, bI), U = right ? d : [-d[0], -d[1], -d[2]], V = b, i;
+    var ya = (-38 + (wob ? 9 * Math.sin(s.t * 0.7) : 0)) * Math.PI / 180, pa = 24 * Math.PI / 180, cyw = Math.cos(ya), syw = Math.sin(ya), cp = Math.cos(pa), sp = Math.sin(pa), cam = [-syw * cp, sp, cyw * cp];
+    function pr(p) { var x = p[0] * cyw + p[2] * syw, z = -p[0] * syw + p[2] * cyw; return [cx + u * x, cy - u * (p[1] * cp - z * sp), p[1] * sp + z * cp]; }
+    function ar(p, q, col, lw, txt) { var a = pr(p), e = pr(q); arrow(c, a[0], a[1], e[0], e[1], col, lw, mini ? 7 : 9); if (txt) { var Ln = Math.hypot(e[0] - a[0], e[1] - a[1]) || 1; label(c, txt, e[0] + (e[0] - a[0]) / Ln * 11, e[1] + (e[1] - a[1]) / Ln * 11, col, mini ? 11 : 13, 'center'); } }
+    var tcol = right ? COL.pos : COL.neg;
+    if (fi < 0) {
+      c.globalAlpha = 0.8; ar([-6 * d[0], -6 * d[1], -6 * d[2]], [6 * d[0], 6 * d[1], 6 * d[2]], '#c98a4a', 3); c.globalAlpha = 1;
+      for (i = -1; i <= 1; i += 2) { var po = d[0] ? [0, 2.5 * i, 0] : [2.5 * i, 0, 0]; ar([po[0] - 5 * b[0], po[1] - 5 * b[1], po[2] - 5 * b[2]], [po[0] + 5 * b[0], po[1] + 5 * b[1], po[2] + 5 * b[2]], COL.bfl, 2, i > 0 ? 'B' : ''); }
+      label(c, 'Strom parallel zu den Feldlinien:', cx, cy + u * 4.6, COL.ink, 12, 'center'); label(c, 'keine Kraft, keine Hand-Regel nötig', cx, cy + u * 4.6 + 16, COL.ink2, 12, 'center');
+      return;
+    }
+    var W = HDIR[fi], off = [0.3, 0.5, -0.9];
+    function L(a, bb, cc) { a += off[0]; bb += off[1]; cc += off[2]; return [a * U[0] + bb * V[0] + cc * W[0], a * U[1] + bb * V[1] + cc * W[1], a * U[2] + bb * V[2] + cc * W[2]]; }
+    function dotc(v) { return v[0] * cam[0] + v[1] * cam[1] + v[2] * cam[2]; }
+    function mix(a, bb, cc) { return [a * U[0] + bb * V[0] + cc * W[0], a * U[1] + bb * V[1] + cc * W[1], a * U[2] + bb * V[2] + cc * W[2]]; }
+    /* Leiter entlang des Daumens mit bewegten Ladungen */
+    var t0 = L(0.4, -2.0, 0), w0 = pr([t0[0] - 7.5 * d[0], t0[1] - 7.5 * d[1], t0[2] - 7.5 * d[2]]), w1 = pr([t0[0] + 7.5 * d[0], t0[1] + 7.5 * d[1], t0[2] + 7.5 * d[2]]);
+    var wg = c.createLinearGradient(w0[0], w0[1] - 3, w0[0], w0[1] + 3);
+    c.strokeStyle = 'rgba(201,138,74,.6)'; c.lineWidth = Math.max(4, u * 0.38); c.lineCap = 'round'; c.beginPath(); c.moveTo(w0[0], w0[1]); c.lineTo(w1[0], w1[1]); c.stroke();
+    c.strokeStyle = 'rgba(255,214,170,.35)'; c.lineWidth = Math.max(1, u * 0.1); c.stroke();
+    var nd = mini ? 4 : 6;
+    for (i = 0; i < nd; i++) {
+      var f = ((s.t * 0.22 + i / nd) % 1), g = right ? f : 1 - f, X = lerp(w0[0], w1[0], g), Y = lerp(w0[1], w1[1], g), wl = Math.hypot(w1[0] - w0[0], w1[1] - w0[1]) || 1, ux = (w1[0] - w0[0]) / wl * (right ? 1 : -1), uy = (w1[1] - w0[1]) / wl * (right ? 1 : -1);
+      if (right) { c.fillStyle = COL.pos; c.beginPath(); c.moveTo(X + ux * 6, Y + uy * 6); c.lineTo(X - ux * 4 - uy * 5, Y - uy * 4 + ux * 5); c.lineTo(X - ux * 4 + uy * 5, Y - uy * 4 - ux * 5); c.closePath(); c.fill(); }
+      else { c.fillStyle = COL.neg; c.beginPath(); c.arc(X, Y, 5.5, 0, 7); c.fill(); c.strokeStyle = '#03050a'; c.lineWidth = 1.6; c.beginPath(); c.moveTo(X - 3, Y); c.lineTo(X + 3, Y); c.stroke(); }
+    }
+    /* Feldlinien im Hintergrund */
+    if (!mini) { c.globalAlpha = 0.3; [[4.8, 4.4], [-4.8, 4.4], [4.8, -4.4], [-4.8, -4.4]].forEach(function (q) { var p0 = [q[0] * U[0] + q[1] * W[0], q[0] * U[1] + q[1] * W[1], q[0] * U[2] + q[1] * W[2]]; ar([p0[0] - 5.5 * b[0], p0[1] - 5.5 * b[1], p0[2] - 5.5 * b[2]], [p0[0] + 5.5 * b[0], p0[1] + 5.5 * b[1], p0[2] + 5.5 * b[2]], COL.bfl, 1.6); }); c.globalAlpha = 1; }
+    /* Hand: Teile nach Tiefe sortiert zeichnen */
+    var prim = [], skin = '#e9b996', edge = '#6f452e', lineC = 'rgba(120,68,44,.5)';
+    function seg(P, Q, w, ring) {
+      var a = pr(P), e = pr(Q), ww = w * u;
+      prim.push({ z: (a[2] + e[2]) / 2, f: function () {
+        c.lineCap = 'round';
+        c.strokeStyle = edge; c.lineWidth = ww + 2.2; c.beginPath(); c.moveTo(a[0], a[1]); c.lineTo(e[0], e[1]); c.stroke();
+        c.strokeStyle = skin; c.lineWidth = ww; c.stroke();
+        var so = ww * 0.2; c.strokeStyle = 'rgba(150,84,52,.26)'; c.lineWidth = ww * 0.5; c.beginPath(); c.moveTo(a[0] + so, a[1] + so); c.lineTo(e[0] + so, e[1] + so); c.stroke();
+        var ho = -ww * 0.17; c.strokeStyle = 'rgba(255,240,226,.5)'; c.lineWidth = ww * 0.26; c.beginPath(); c.moveTo(a[0] + ho, a[1] + ho); c.lineTo(e[0] + ho, e[1] + ho); c.stroke();
+        if (ring) { var Ln = Math.hypot(e[0] - a[0], e[1] - a[1]); if (Ln > 3) { var px = -(e[1] - a[1]) / Ln, py = (e[0] - a[0]) / Ln, mx = lerp(a[0], e[0], 0.3), my = lerp(a[1], e[1], 0.3); c.lineCap = 'butt'; c.strokeStyle = ring; c.lineWidth = Math.max(3, u * 0.32); c.beginPath(); c.moveTo(mx - px * ww * 0.5, my - py * ww * 0.5); c.lineTo(mx + px * ww * 0.5, my + py * ww * 0.5); c.stroke(); } }
+      } });
+    }
+    function crease(P, Q, w) { var a = pr(P), e = pr(Q); prim.push({ z: a[2] + 0.06, f: function () { var Ln = Math.hypot(e[0] - a[0], e[1] - a[1]); if (Ln < 2) return; var px = -(e[1] - a[1]) / Ln, py = (e[0] - a[0]) / Ln, h = w * u * 0.3; c.lineCap = 'round'; c.strokeStyle = lineC; c.lineWidth = 1.1; c.beginPath(); c.moveTo(a[0] - px * h, a[1] - py * h); c.lineTo(a[0] + px * h, a[1] + py * h); c.stroke(); } }); }
+    function nail(P, Q, w, nrm) { var vis = dotc(nrm); if (vis < 0.15) return; var a = pr(P), e = pr(Q); prim.push({ z: (a[2] + e[2]) / 2 + 0.08, f: function () { var Ln = Math.hypot(e[0] - a[0], e[1] - a[1]); if (Ln < 3) return; var ang = Math.atan2(e[1] - a[1], e[0] - a[0]); c.beginPath(); c.ellipse(lerp(a[0], e[0], 0.72), lerp(a[1], e[1], 0.72), Math.min(Ln * 0.42, w * u * 0.5), w * u * 0.3 * clamp(vis, 0.35, 1), ang, 0, 7); c.fillStyle = '#f8e4da'; c.fill(); c.strokeStyle = 'rgba(160,105,90,.75)'; c.lineWidth = 1; c.stroke(); } }); }
+    function finger(pts, ws, ring, nrm) { for (var k = 0; k < pts.length - 1; k++) { seg(pts[k], pts[k + 1], ws[k], k === pts.length - 2 ? ring : null); if (k) crease(pts[k], pts[k + 1], ws[k]); } var n = pts.length; if (nrm) nail(pts[n - 2], pts[n - 1], ws[n - 2], nrm); }
+    /* Handflaeche bzw. Handruecken */
+    var facing = dotc(W), pl = [[0.6, 0.2], [-1.0, 0.25], [-2.3, 0.0], [-3.3, -0.4], [-3.4, -2.2], [-2.75, -3.75], [-0.25, -3.85], [0.7, -2.7], [0.8, -1.0]].map(function (q) { return pr(L(q[0], q[1], 0)); }), pz = 0;
+    pl.forEach(function (q) { pz += q[2] / pl.length; });
+    function P2(a, bb) { return pr(L(a, bb, 0)); }
+    prim.push({ z: pz, f: function () {
+      var col = facing > 0 ? '#f0c8a8' : '#deab86';
+      c.lineJoin = 'round'; c.beginPath(); pl.forEach(function (q, k) { if (k) c.lineTo(q[0], q[1]); else c.moveTo(q[0], q[1]); }); c.closePath();
+      c.strokeStyle = edge; c.lineWidth = u * 0.85 + 2.2; c.stroke(); c.strokeStyle = col; c.lineWidth = u * 0.85; c.stroke(); c.fillStyle = col; c.fill();
+      c.strokeStyle = lineC; c.lineWidth = 1.2; c.lineCap = 'round';
+      function curve(p0, p1, p2) { var a = P2(p0[0], p0[1]), m = P2(p1[0], p1[1]), e = P2(p2[0], p2[1]); c.beginPath(); c.moveTo(a[0], a[1]); c.quadraticCurveTo(m[0], m[1], e[0], e[1]); c.stroke(); }
+      if (facing > 0) { curve([-3.1, -1.0], [-1.3, -0.6], [0.1, -0.7]); curve([-3.0, -1.7], [-1.4, -1.5], [0.4, -1.1]); curve([0.3, -1.0], [-1.2, -1.7], [-0.9, -3.5]); }
+      else { [[0, 0.05], [-0.98, 0.1], [-1.95, -0.05], [-2.85, -0.35]].forEach(function (k) { curve([k[0] - 0.3, k[1] - 0.25], [k[0], k[1] + 0.05], [k[0] + 0.3, k[1] - 0.25]); }); c.strokeStyle = 'rgba(120,68,44,.22)'; curve([-0.1, -0.5], [-0.6, -2], [-1.0, -3.4]); curve([-1.0, -0.5], [-1.2, -2], [-1.4, -3.4]); curve([-1.95, -0.6], [-1.8, -2], [-1.8, -3.4]); }
+    } });
+    /* Handgelenk und Unterarm, laeuft aus */
+    var fa = pr(L(-1.5, -3.9, 0)), fb = pr(L(-1.5, -6.6, 0));
+    prim.push({ z: (fa[2] + fb[2]) / 2 - 0.2, f: function () {
+      var g1 = c.createLinearGradient(fa[0], fa[1], fb[0], fb[1]); g1.addColorStop(0, edge); g1.addColorStop(1, 'rgba(111,69,46,0)');
+      var g2 = c.createLinearGradient(fa[0], fa[1], fb[0], fb[1]); g2.addColorStop(0, skin); g2.addColorStop(1, 'rgba(233,185,150,0)');
+      c.lineCap = 'butt'; c.strokeStyle = g1; c.lineWidth = 2.5 * u + 2.2; c.beginPath(); c.moveTo(fa[0], fa[1]); c.lineTo(fb[0], fb[1]); c.stroke(); c.strokeStyle = g2; c.lineWidth = 2.5 * u; c.stroke();
+    } });
+    var back = mix(0, 0, -1), thumbN = mix(0, 0.75, -0.65);
+    finger([L(0, 0.1, 0), L(0, 1.55, 0.05), L(0, 2.65, 0.12), L(0, 3.55, 0.22)], [0.92, 0.84, 0.76], COL.bfl, back);
+    finger([L(-0.98, 0.1, 0), L(-0.98, 0.3, 1.45), L(-0.98, 0.36, 2.55), L(-0.98, 0.36, 3.45)], [0.94, 0.86, 0.78], COL.force, mix(0, 1, 0));
+    finger([L(-1.95, -0.05, 0), L(-1.95, 0.1, 1.25), L(-1.95, -0.95, 1.5), L(-1.95, -1.2, 0.7)], [0.88, 0.8, 0.72], null, null);
+    finger([L(-2.85, -0.35, 0), L(-2.85, -0.25, 1.0), L(-2.85, -1.1, 1.2), L(-2.85, -1.3, 0.55)], [0.74, 0.68, 0.62], null, null);
+    finger([L(0.2, -3.1, 0.1), L(1.25, -2.15, 0.15), L(2.5, -2.0, 0.1), L(3.6, -2.0, 0.05)], [1.3, 1.02, 0.92], tcol, thumbN);
+    function arw(P, Q, col, txt) { var a = pr(P), e = pr(Q); prim.push({ z: (a[2] + e[2]) / 2 + 0.01, f: function () { ar(P, Q, col, mini ? 2.8 : 3.5, txt); } }); }
+    arw(L(3.6, -2.0, 0.05), L(6.3, -2.0, 0.05), tcol, right ? 'I' : 'e⁻');
+    arw(L(0, 3.55, 0.22), L(0, 6.2, 0.22), COL.bfl, 'B');
+    arw(L(-0.98, 0.36, 3.45), L(-0.98, 0.36, 6.1), COL.force, 'F');
+    prim.sort(function (a, e) { return a.z - e.z; }).forEach(function (q) { q.f(); });
+  },
+  draw: function (s, c, W, H) {
+    var both = s.v.view === 'both', stack = both && W < 620, fi = M5H.fdir(s), fs = W < 620 ? 10 : 11;
+    function panel(x0, y0, w, h, right) {
+      var cx = x0 + w / 2, cy = y0 + h * 0.5, u = Math.min(w, h * 1.2) / 17.5;
+      c.save(); c.beginPath(); c.rect(x0, y0, w, h); c.clip();
+      M5H.hand(s, c, cx, cy, u, right);
+      label(c, right ? 'RECHTE HAND' : 'LINKE HAND', x0 + 12, y0 + 16, right ? COL.pos : COL.neg, 12, 'left');
+      label(c, 'physikalische Stromrichtung: Elektronen (− → +)', x0 + 12, y0 + 33, COL.ink2, fs, 'left');
+      if (fi >= 0) {
+        var dn = HNAME[right ? s.v.d : (s.v.d ^ 1)];
+        label(c, 'Daumen: ' + (right ? 'Strom I ' : 'Elektronen ') + dn, x0 + 12, y0 + h - 44, right ? COL.pos : COL.neg, fs, 'left');
+        label(c, 'Zeigefinger: Feld B ' + HNAME[s.v.b], x0 + 12, y0 + h - 28, COL.bfl, fs, 'left');
+        label(c, 'Mittelfinger: Kraft F ' + HNAME[fi], x0 + 12, y0 + h - 12, COL.force, fs, 'left');
+      }
+      c.restore();
+    }
+    if (!both) panel(0, 0, W, H, s.v.view === 'r');
+    else if (stack) { panel(0, 0, W, H / 2, true); panel(0, H / 2, W, H / 2, false); c.strokeStyle = COL.line2; c.lineWidth = 1; c.beginPath(); c.moveTo(0, H / 2); c.lineTo(W, H / 2); c.stroke(); }
+    else { panel(0, 0, W / 2, H, true); panel(W / 2, 0, W / 2, H, false); c.strokeStyle = COL.line2; c.lineWidth = 1; c.beginPath(); c.moveTo(W / 2, 0); c.lineTo(W / 2, H); c.stroke(); }
+  },
+  read: function (s) {
+    var fi = M5H.fdir(s);
+    if (fi < 0) return [['Strom und Feld', 'parallel', '', 'warn'], ['Kraft F', 'keine', '', 'hot']];
+    return [['Daumen: Elektronen bewegen sich', HNAME[s.v.d ^ 1], '', 'elec'], ['Zeigefinger: Magnetfeld B', HNAME[s.v.b], ''], ['Mittelfinger: Kraft F', HNAME[fi], '', 'hot']];
+  }
+};
+
+/* =====================================================================
+   VIRTUELLES EXPERIMENT: Stromwaage mit Geraeten (Entsprechung zu AB_EMF_04).
+   Hufeisenmagnet auf der Waage, Leiterstueck haengt im Feld (Blick entlang des Leiters),
+   Netzgeraet + Amperemeter, optional Teslameter. F = I * l * B, Anzeige der Waage dm = F / g.
+   Elektronenbewegung "in die Ebene" (pol = 1) mit B nach rechts: Kraft auf den Leiter nach oben,
+   auf den Magneten nach unten, die Waage zeigt mehr (positives dm).
+   ===================================================================== */
+var LAB = { Ba: 0.060, Bb: 0.120, g: 9.81 };
+function lcd(c, x, y, w, h, txt, col) {
+  roundRect(c, x, y, w, h, 4); c.fillStyle = '#07140d'; c.fill(); c.strokeStyle = 'rgba(140,255,155,.25)'; c.lineWidth = 1; c.stroke();
+  c.font = 'bold ' + Math.round(h * 0.56) + 'px ' + MONO; c.fillStyle = col || '#8cff9b'; c.textAlign = 'right'; c.textBaseline = 'middle'; c.fillText(txt, x + w - 7, y + h / 2 + 1);
+}
+var M5V_PARTNER = { Np: 'Nm', Nm: 'Np', Ap: 'Am', Am: 'Ap', L1: 'L2', L2: 'L1' };
+/* Nach fuenf Fehlversuchen beim Verkabeln wird die richtige Schaltung gruen gestrichelt gezeigt (s.showSol). */
+function labFail(s, Sim, a, b, msgId, solText) {
+  if (s.ok) { s.fails = 0; s.showSol = false; return; }
+  /* Fehlversuch = die Pruefung meldet einen echten Fehler (Kurzschluss, ueberbrueckt, verpolt, nicht geschlossen), nicht nur "es fehlen noch Kabel" */
+  var r = Sim.evalCircuit(s), bad = !r.ok && r.msg.indexOf('Es fehlen noch') !== 0 && r.msg.indexOf('Baue zuerst') !== 0;
+  if (!bad) return;
+  s.fails = (s.fails || 0) + 1;
+  if (s.fails < 5) return;
+  var first = !s.showSol, m = $(msgId); s.showSol = true;
+  if (m) m.innerHTML += '<br><br>' + (first ? '<b>Nach fünf Fehlversuchen zeige ich dir die richtige Verkabelung</b> (grün gestrichelt): ' + solText : 'Die grün gestrichelten Kabel zeigen die richtige Verkabelung.');
+}
+function labSolution(c, s, T, pairs, W, H) {
+  if (!s.showSol || s.ok) return;
+  pairs.forEach(function (w) { M5V.cable(c, T[w[0]], T[w[1]], '#7ef7a8', 3.5, true); });
+  label(c, 'Richtige Verkabelung (grün gestrichelt)', W * 0.03, H * 0.07, '#7ef7a8', 12, 'left');
+}
+var M5V = {
+  roStrip: true,
+  aspect: 0.56,
+  ctl: [
+    { id: 'gAuf', g: 'Aufbau', items: [
+      { t: 'html', k: 'how', html: '<div class="note"><b>Kurzanleitung</b><ol style="margin:.4em 0 0;padding-left:1.1em"><li>Ziehe mit der Maus oder dem Finger von Buchse zu Buchse und lege <b>drei Kabel</b>: Netzgerät → Amperemeter → Leiterstück → zurück zum Netzgerät.</li><li>Das Amperemeter gehört <b>in Reihe</b>. Der Strom fließt an der roten Buchse (+) hinein.</li><li>Stimmt die Schaltung, schalte das Netzgerät ein. Erst dann erscheinen die Regler.</li><li>Stelle die Stromstärke ein, notiere Messwerte und bestimme B.</li></ol></div>' },
+      { t: 'btn', k: 'tip', nm: 'Tipp zur Schaltung', act: function (s) { M5V.tip(s); } },
+      { t: 'btn', k: 'clrw', nm: 'Alle Kabel entfernen', act: function (s) { s.wires = []; s.sel = null; M5V.recheck(s, true); } },
+      { t: 'chip', k: 'plan', nm: 'Schaltskizze zeigen', val: false },
+      { t: 'chip', k: 'on', nm: 'Netzgerät einschalten', val: false, show: function (s) { return s.ok; } },
+      { t: 'html', k: 'msg', html: '<div class="note" id="m5vmsg">Baue zuerst die Schaltung auf. Beginne am roten Pluspol des Netzgeräts.</div>' }] },
+    { id: 'gNet', g: 'Netzgerät', show: function (s) { return s.ok && s.v.on; }, items: [
+      { t: 'range', k: 'I', nm: 'Stromstärke am Netzgerät', min: 0, max: 6, step: 0.25, val: 0, fmt: function (v) { return nf(v, 2) + ' A'; } }] },
+    { id: 'gLei', g: 'Leiterstück', show: function (s) { return s.ok && s.v.on; }, items: [
+      { t: 'seg', k: 'len', nm: 'Länge im Feld ℓ', val: 4, opts: [[2, '2 cm'], [4, '4 cm'], [8, '8 cm']] },
+      { t: 'range', k: 'dw', nm: 'Drahtdurchmesser (Querschnitt)', min: 0.5, max: 3, step: 0.5, val: 1, fmt: function (v) { return nf(v, 1) + ' mm'; } }] },
+    { id: 'gMag', g: 'Magnet', show: function (s) { return s.ok && s.v.on; }, items: [{ t: 'seg', k: 'mag', nm: 'Hufeisenmagnet', val: 'a', opts: [['a', 'Magnet 1'], ['b', 'Magnet 2']] }] },
+    { id: 'gMes', g: 'Messen', show: function (s) { return s.ok && s.v.on; }, items: [
+      { t: 'btn', k: 'rec', nm: 'Messwert in die Tabelle', primary: true, act: function (s) { M5V.record(s); } },
+      { t: 'btn', k: 'clr', nm: 'Tabelle leeren', act: function (s) { s.rows = []; M5V.table(s); } },
+      { t: 'chip', k: 'tes', nm: 'Teslameter zur Kontrolle', val: false },
+      { t: 'chip', k: 'ausw', nm: 'Auswertung zeigen (F, B)', val: false }] }
+  ],
+  legend: [['l', COL.bfl, 'Magnetfeld B (von N nach S)'], ['sw', COL.neg, 'Elektronen im Leiter'], ['l', COL.force, 'Kraft auf den Leiter'], ['sw', '#8cff9b', 'Anzeigen der Geräte']],
+  init: function (s) { s.rows = []; s.tmr = 0; s.rI = 0; s.rd = 0; s.rt = 0; s.wires = []; s.sel = null; s.drag = null; s.cur = null; s.ok = false; s.pol = 1; s.tipn = 0; s.fails = 0; s.showSol = false; s.v.on = false; setTimeout(function () { M5V.table(s); }, 0); },
+  change: function (s, k) {
+    if (k === 'ausw') M5V.table(s);
+    if (k === 'on') { s.tmr = 0; var m = $('#m5vmsg'); if (m) m.innerHTML = s.v.on ? 'Das Netzgerät ist an. Stelle jetzt die Stromstärke ein.' : 'Das Netzgerät ist aus.'; }
+    s.tmr = 0;
+  },
+  Ieff: function (s) { return s.ok && s.v.on ? s.v.I : 0; },
+  Bt: function (s) { return s.v.mag === 'a' ? LAB.Ba : LAB.Bb; },
+  Fn: function (s) { return s.pol * M5V.Ieff(s) * s.v.len * 0.01 * M5V.Bt(s); },
+  /* ---------- Verkabelung ---------- */
+  geo: function (s) {
+    var W = s.W, H = s.H, u = Math.min(W / 16, H / 9), narrow = W < 640, cx = W * (narrow ? 0.52 : 0.50), floor = H * 0.90;
+    var nx = W * (narrow ? 0.66 : 0.70), nw = W * (narrow ? 0.32 : 0.27), ny = H * 0.03, nh = H * 0.30, ay = H * 0.47, ah = 1.25 * u;
+    var wh = 1.6 * u, wy = floor - wh, yk = wy - 0.5 * u, y0 = yk - 3.0 * u, py = y0 + 1.5 * u, hy = H * 0.26;
+    return { W: W, H: H, u: u, narrow: narrow, cx: cx, floor: floor, nx: nx, nw: nw, ny: ny, nh: nh, ay: ay, ah: ah, wx: cx - 3.3 * u, ww: 6.6 * u, wh: wh, wy: wy, yk: yk, y0: y0, py: py, hy: hy,
+      T: { Np: { x: nx + 0.28 * nw, y: ny + nh, col: '#d65a4a', n: '+' }, Nm: { x: nx + 0.72 * nw, y: ny + nh, col: '#9aa6bb', n: '−' },
+           Ap: { x: nx + 0.28 * nw, y: ay, col: '#d65a4a', n: '+' }, Am: { x: nx + 0.72 * nw, y: ay, col: '#9aa6bb', n: '−' },
+           L2: { x: cx - 0.95 * u, y: hy - 0.5 * u, col: '#e8a36a', n: 'hinten' }, L1: { x: cx + 0.95 * u, y: hy - 0.5 * u, col: '#e8a36a', n: 'vorn' } } };
+  },
+  hit: function (s, X, Y) { var g = M5V.geo(s), best = null, bd = 22; for (var k in g.T) { var d = Math.hypot(X - g.T[k].x, Y - g.T[k].y); if (d < bd) { bd = d; best = k; } } return best; },
+  addWire: function (s, a, b) {
+    if (a === b) return;
+    s.wires = s.wires.filter(function (w) { return w[0] !== a && w[1] !== a && w[0] !== b && w[1] !== b; });
+    s.wires.push([a, b]); M5V.recheck(s, true); labFail(s, M5V, a, b, '#m5vmsg', 'Netzgerät (+) → Amperemeter (+), Amperemeter (−) → Leiterstück „hinten“, Leiterstück „vorn“ → Netzgerät (−).');
+  },
+  down: function (s, X, Y) {
+    var t = M5V.hit(s, X, Y); if (!t) { s.sel = null; return false; }
+    if (s.sel && s.sel !== t) { M5V.addWire(s, s.sel, t); s.sel = null; s.drag = null; return true; }
+    var w = null; s.wires.forEach(function (q) { if (q[0] === t || q[1] === t) w = q; });
+    if (w) { s.wires = s.wires.filter(function (q) { return q !== w; }); s.drag = { from: w[0] === t ? w[1] : w[0], picked: true }; M5V.recheck(s, false); }
+    else s.drag = { from: t, picked: false };
+    s.cur = { x: X, y: Y }; s.sel = null; return true;
+  },
+  move: function (s, X, Y) { if (s.drag) s.cur = { x: X, y: Y }; },
+  up: function (s) {
+    if (!s.drag) return;
+    var t = s.cur ? M5V.hit(s, s.cur.x, s.cur.y) : null, f = s.drag.from;
+    if (t && t !== f) M5V.addWire(s, f, t);
+    else if (!s.drag.picked && (!t || t === f)) s.sel = f;
+    s.drag = null; s.cur = null; M5V.recheck(s, true);
+  },
+  /* prueft die Schaltung: gueltig ist nur eine Reihenschaltung N+ -> ... -> N- mit richtig gepoltem Amperemeter */
+  evalCircuit: function (s) {
+    var W = s.wires, conn = {}, i, dev = function (t) { return t.charAt(0); };
+    for (i = 0; i < W.length; i++) {
+      var a = W[i][0], b = W[i][1];
+      if (M5V_PARTNER[a] === b) {
+        var d = dev(a);
+        return { ok: false, msg: d === 'N' ? 'Kurzschluss! Das Kabel verbindet Plus und Minus des Netzgeräts direkt. Das darf nie passieren: Es würde ein viel zu großer Strom fließen.' : d === 'A' ? 'Dieses Kabel überbrückt das Amperemeter. Dann fließt der Strom am Gerät vorbei und es misst nichts.' : 'Dieses Kabel überbrückt das Leiterstück. Dann fließt kein Strom durch den Leiter, und es gibt keine Kraft.' };
+      }
+      conn[a] = b; conn[b] = a;
+    }
+    if (!W.length) return { ok: false, msg: 'Baue zuerst die Schaltung auf. Beginne am roten Pluspol des Netzgeräts.' };
+    if (W.length < 3) return { ok: false, msg: 'Es fehlen noch ' + (3 - W.length) + ' Kabel. Der Strom muss vom Pluspol durch alle Geräte zurück zum Minuspol fließen können.' };
+    var x1 = conn.Np, x2 = conn[M5V_PARTNER[x1]], x3 = conn[M5V_PARTNER[x2]];
+    if (x3 !== 'Nm') return { ok: false, msg: 'Der Stromkreis ist noch nicht geschlossen. Prüfe, ob jede Buchse genau ein Kabel hat.' };
+    var am = dev(x1) === 'A' ? x1 : x2, le = dev(x1) === 'L' ? x1 : x2;
+    if (am === 'Am') return { ok: false, msg: 'Das Amperemeter ist verpolt: Der Strom muss an der roten Buchse (+) hineinfließen. Tausche die beiden Kabel am Amperemeter.' };
+    return { ok: true, pol: le === 'L2' ? 1 : -1, msg: 'Die Schaltung ist richtig: Netzgerät → Amperemeter → Leiterstück → Netzgerät. Schalte jetzt das Netzgerät ein.' };
+  },
+  recheck: function (s, show) {
+    var r = M5V.evalCircuit(s); s.ok = r.ok; if (r.ok) s.pol = r.pol;
+    if (!r.ok) { s.v.on = false; s.v.I = 0; }
+    if (show) { var m = $('#m5vmsg'); if (m) m.innerHTML = r.msg; }
+    s.rows = s.rows; s.updCtls(); s.updLegend();
+  },
+  tip: function (s) {
+    var tips = ['Ein Stromkreis muss geschlossen sein: Der Strom fließt vom Pluspol durch alle Geräte zurück zum Minuspol.',
+      'Reihenschaltung: Netzgerät (+) → Amperemeter (+), Amperemeter (−) → Leiterstück, Leiterstück → Netzgerät (−).',
+      'Probiere es so: Rot am Netzgerät zur roten Buchse des Amperemeters, dann Amperemeter (−) zu „hinten“ am Halter, und „vorn“ zurück zum Minus des Netzgeräts.',
+      'Tauschst du später die beiden Kabel am Leiterstück („vorn“ und „hinten“), kehrt sich die Stromrichtung im Leiter um. Dann zeigt die Waage ein Minus.'];
+    var m = $('#m5vmsg'); if (m) m.innerHTML = tips[s.tipn % tips.length]; s.tipn++;
+  },
+  /* ---------- Messung ---------- */
+  measure: function (s) {
+    var g = function () { return (Math.random() + Math.random() + Math.random() - 1.5) / 1.5; }, I = M5V.Ieff(s);
+    s.rI = I > 0 ? Math.max(0, I + 0.01 * g()) : 0;
+    s.rd = I > 0 ? Math.round((M5V.Fn(s) / LAB.g * 1000 + 0.012 * g()) * 100) / 100 : 0;
+    s.rt = Math.round(M5V.Bt(s) * 1e3 + 0.8 * g());
+  },
+  step: function (s, dt) { s.tmr -= dt; if (s.tmr > 0) return; s.tmr = 0.45; M5V.measure(s); },
+  record: function (s) {
+    var msg = $('#m5vmsg'); M5V.measure(s);
+    if (M5V.Ieff(s) <= 0) { if (msg) msg.innerHTML = 'Bei I = 0 gibt es nichts zu messen. Stelle eine Stromstärke ein.'; return; }
+    if (s.rows.length >= 14) { if (msg) msg.innerHTML = 'Die Tabelle ist voll. Leere sie, um neu zu beginnen.'; return; }
+    s.rows.push({ I: s.rI, m: s.rd, l: s.v.len, d: s.v.dw, mag: s.v.mag, pol: s.pol });
+    if (msg) msg.innerHTML = 'Notiert: I = ' + nf(s.rI, 2) + ' A, Δm = ' + nf(s.rd, 2) + ' g.';
+    M5V.table(s);
+  },
+  rowF: function (r) { return Math.abs(r.m) * LAB.g; },
+  rowB: function (r) { return (Math.abs(r.m) * LAB.g * 1e-3) / (r.I * r.l * 0.01) * 1e3; },
+  table: function (s) {
+    var el = $('#m5vtab'); if (!el) return;
+    if (!s.rows.length) { el.innerHTML = '<p class="note" style="margin:0">Messtabelle: Noch keine Werte. Baue zuerst die Schaltung auf. Miss dann mindestens fünf Stromstärken bei gleichem Magneten und gleicher Länge.</p>'; return; }
+    var A = s.v.ausw, h = '<div class="tbl"><table><tr><th>Nr.</th><th>Magnet</th><th>ℓ in cm</th><th>d in mm</th><th>Elektronen</th><th>I in A</th><th>Δm in g</th>' + (A ? '<th>F = Δm·g in mN</th><th>F/I in mN/A</th><th>B in mT</th>' : '') + '</tr>';
+    s.rows.forEach(function (r, i) {
+      h += '<tr><td>' + (i + 1) + '</td><td>' + (r.mag === 'a' ? '1' : '2') + '</td><td>' + r.l + '</td><td>' + nf(r.d, 1) + '</td><td>' + (r.pol > 0 ? '⊗' : '⊙') + '</td><td>' + nf(r.I, 2) + '</td><td>' + nf(r.m, 2) + '</td>' +
+        (A ? '<td>' + nf(M5V.rowF(r), 1) + '</td><td>' + nf(M5V.rowF(r) / r.I, 2) + '</td><td>' + nf(M5V.rowB(r), 0) + '</td>' : '') + '</tr>';
+    });
+    h += '</table></div>';
+    if (A) {
+      var same = s.rows.filter(function (r) { return r.mag === s.rows[0].mag && r.l === s.rows[0].l; }), sum = 0; same.forEach(function (r) { sum += M5V.rowB(r); });
+      h += '<p class="note" style="margin:6px 0 0">Mittelwert von B (alle Zeilen mit Magnet ' + (s.rows[0].mag === 'a' ? '1' : '2') + ' und ℓ = ' + s.rows[0].l + ' cm): <b>' + nf(sum / same.length, 0) + ' mT</b>. Gerechnet wird mit \\(B = \\frac{F}{I\\cdot\\ell}\\), \\(F = \\Delta m\\cdot g\\) und \\(g = 9{,}81\\,\\tfrac{\\mathrm{N}}{\\mathrm{kg}}\\). Vergleiche Zeilen, die sich nur im Drahtdurchmesser d unterscheiden.</p>';
+    } else h += '<p class="note" style="margin:6px 0 0">Tipp: Schalte „Auswertung zeigen“ ein, um F und B zu sehen. Rechne zuerst selbst: \\(F = \\Delta m\\cdot g\\), \\(B = \\frac{F}{I\\cdot\\ell}\\).</p>';
+    el.innerHTML = h; if (TEXQ) TEXQ(el);
+  },
+  read: function (s) {
+    if (!s.ok) return [['Schaltung', 'noch nicht fertig', '', 'warn'], ['Netzgerät', 'aus', '']];
+    if (!s.v.on) return [['Schaltung', 'in Ordnung', '', 'elec'], ['Netzgerät', 'aus: bitte einschalten', '', 'warn']];
+    var r = [['Amperemeter', nf(s.rI, 2), 'A', 'hot'], ['Waage', nf(Math.abs(s.rd) < 0.005 ? 0 : s.rd, 2), 'g', 'elec'], ['Leiterstück ℓ', String(s.v.len), 'cm']];
+    if (s.v.tes) r.push(['Teslameter', String(s.rt), 'mT', 'mag']);
+    return r;
+  },
+  /* ---------- Zeichnung ---------- */
+  cable: function (c, a, b, col, w, dashed) {
+    var mx = (a.x + b.x) / 2, my = (a.y + b.y) / 2 + Math.min(70, Math.hypot(a.x - b.x, a.y - b.y) * 0.32);
+    c.lineCap = 'round'; c.strokeStyle = 'rgba(0,0,0,.55)'; c.lineWidth = w + 3; c.beginPath(); c.moveTo(a.x, a.y); c.quadraticCurveTo(mx, my, b.x, b.y); c.stroke();
+    c.strokeStyle = col; c.lineWidth = w; if (dashed) c.setLineDash([6, 5]); c.beginPath(); c.moveTo(a.x, a.y); c.quadraticCurveTo(mx, my, b.x, b.y); c.stroke(); c.setLineDash([]);
+  },
+  draw: function (s, c, W, H) {
+    var G = M5V.geo(s), u = G.u, narrow = G.narrow, cx = G.cx, floor = G.floor, i, T = G.T, act = M5V.Ieff(s) > 0, ed = s.pol > 0, Fn = M5V.Fn(s);
+    var wx = G.wx, ww = G.ww, wh = G.wh, wy = G.wy, yk = G.yk, y0 = G.y0, py = G.py, hy = G.hy, nx = G.nx, nw = G.nw, ny = G.ny, nh = G.nh;
+    c.fillStyle = '#0c1424'; c.fillRect(0, floor, W, H - floor); c.strokeStyle = COL.line2; c.lineWidth = 1; c.beginPath(); c.moveTo(0, floor); c.lineTo(W, floor); c.stroke();
+    if (s.v.tes && !narrow && s.ok && s.v.on) { c.strokeStyle = 'rgba(207,214,226,.5)'; c.lineWidth = 2; c.beginPath(); c.moveTo(cx + 0.9 * u, py + 1.2 * u); c.lineTo(nx, H * 0.70); c.stroke(); }
+    /* Waage */
+    roundRect(c, wx, wy, ww, wh, 7); var wg = c.createLinearGradient(0, wy, 0, wy + wh); wg.addColorStop(0, '#d3dae6'); wg.addColorStop(1, '#8e99ab'); c.fillStyle = wg; c.fill(); c.strokeStyle = '#2a3a52'; c.lineWidth = 1.5; c.stroke();
+    var on = s.ok && s.v.on;
+    lcd(c, wx + ww - 3.3 * u, wy + 0.3 * u, 3.0 * u, wh - 0.6 * u, on ? nf(Math.abs(s.rd) < 0.005 ? 0 : s.rd, 2) + ' g' : '– – –', '#8cff9b');
+    label(c, 'Waage', wx + 0.5 * u, wy + wh / 2, '#1c2738', 12, 'left');
+    /* Magnet */
+    c.fillStyle = '#9aa3b0'; c.fillRect(cx - 3.2 * u, yk, 6.4 * u, 0.5 * u);
+    c.fillStyle = '#e04c4c'; c.fillRect(cx - 3.2 * u, y0, 1.5 * u, 3.0 * u); c.fillStyle = '#34b86a'; c.fillRect(cx + 1.7 * u, y0, 1.5 * u, 3.0 * u);
+    label(c, 'N', cx - 2.45 * u, y0 + 1.5 * u, '#fff', 15, 'center'); label(c, 'S', cx + 2.45 * u, y0 + 1.5 * u, '#fff', 15, 'center');
+    for (i = -1; i <= 1; i += 2) arrow(c, cx - 1.6 * u, py + i * 1.1 * u, cx + 1.6 * u, py + i * 1.1 * u, COL.bfl, 1.6, 8);
+    label(c, 'B', cx + 1.2 * u, py + 1.75 * u, COL.bfl, 12, 'center');
+    /* Leiterstueck */
+    var wr = 5 + 2.2 * s.v.dw, hxL = cx - 0.45 * u, hxR = cx + 0.45 * u;
+    c.strokeStyle = '#e8a36a'; c.lineWidth = 2; c.beginPath(); c.moveTo(hxL, py - wr + 2); c.lineTo(hxL, hy); c.moveTo(hxR, py - wr + 2); c.lineTo(hxR, hy); c.stroke();
+    c.fillStyle = '#5a3a1c'; c.beginPath(); c.arc(cx, py, wr, 0, 7); c.fill(); c.strokeStyle = '#e8a36a'; c.lineWidth = 2; c.beginPath(); c.arc(cx, py, wr, 0, 7); c.stroke();
+    if (act) { c.fillStyle = '#0b2236'; c.beginPath(); c.arc(cx, py, Math.max(5, wr - 3), 0, 7); c.fill(); if (ed) symIn(c, cx, py, Math.max(5, wr - 3), COL.neg, 1.8); else symOut(c, cx, py, Math.max(5, wr - 3), COL.neg, 1.8); }
+    if (act) {
+      var fl = clamp(Math.abs(Fn) / 0.0576 * 1.8 * u, 0.3 * u, 2.2 * u), dr = Fn > 0 ? -1 : 1;
+      arrow(c, cx + wr + 8, py, cx + wr + 8, py + dr * fl, COL.force, 3, 9); label(c, 'F', cx + wr + 20, py + dr * fl / 2, COL.force, 12, 'left');
+      arrow(c, cx + 3.55 * u, y0 + 1.5 * u, cx + 3.55 * u, y0 + 1.5 * u - dr * fl, COL.force, 3, 9); label(c, 'F', cx + 3.55 * u + 11, y0 + 1.5 * u - dr * fl / 2, COL.force, 11, 'left');
+    }
+    /* Halter */
+    c.fillStyle = '#7d8798'; c.fillRect(cx - 1.4 * u, hy - 0.22 * u, 2.8 * u, 0.44 * u);
+    label(c, 'Halter (fest)', cx + 1.6 * u, hy, COL.ink3, 10, 'left');
+    c.fillStyle = '#0b1a2e'; [hxL, hxR].forEach(function (x) { c.beginPath(); c.arc(x, hy, 3.2, 0, 7); c.fill(); });
+    /* Netzgeraet */
+    roundRect(c, nx, ny, nw, nh, 8); var ng = c.createLinearGradient(0, ny, 0, ny + nh); ng.addColorStop(0, '#2a3548'); ng.addColorStop(1, '#161e2e'); c.fillStyle = ng; c.fill(); c.strokeStyle = on ? '#6fbf8a' : '#4a5a74'; c.lineWidth = 1.5; c.stroke();
+    label(c, 'Netzgerät', nx + nw / 2, ny + 14, COL.ink2, 12, 'center');
+    lcd(c, nx + nw * 0.12, ny + nh * 0.22, nw * 0.76, nh * 0.26, on ? 'I = ' + nf(s.v.I, 2) + ' A' : (s.ok ? 'AUS' : '– – –'), on ? '#ffd24a' : '#6b7589');
+    var kx = nx + nw / 2, ky = ny + nh * 0.68, kr = Math.min(nh * 0.14, 20), kang = (-135 + (on ? s.v.I : 0) / 6 * 270) * Math.PI / 180;
+    c.fillStyle = '#3a475e'; c.beginPath(); c.arc(kx, ky, kr, 0, 7); c.fill(); c.strokeStyle = '#8a97ad'; c.lineWidth = 2; c.stroke(); c.strokeStyle = '#ffd24a'; c.beginPath(); c.moveTo(kx, ky); c.lineTo(kx + Math.sin(kang) * kr * 0.85, ky - Math.cos(kang) * kr * 0.85); c.stroke();
+    /* Amperemeter */
+    roundRect(c, nx, G.ay, nw, G.ah + 0.6 * u, 6); c.fillStyle = '#1a2538'; c.fill(); c.strokeStyle = '#7d8798'; c.lineWidth = 1.5; c.stroke();
+    label(c, 'Amperemeter', nx + nw / 2, G.ay + 13, COL.ink3, 10, 'center');
+    lcd(c, nx + nw * 0.12, G.ay + 22, nw * 0.76, G.ah + 0.6 * u - 30, nf(s.rI, 2) + ' A', '#8cff9b');
+    /* Teslameter */
+    if (s.v.tes && on) {
+      c.fillStyle = '#ffd24a'; c.fillRect(cx + 0.5 * u, py + 1.05 * u, 0.9 * u, 0.3 * u);
+      if (!narrow) { var ty = H * 0.68; roundRect(c, nx, ty, nw, 1.9 * u, 7); c.fillStyle = '#1a2538'; c.fill(); c.strokeStyle = '#7d8798'; c.lineWidth = 1.5; c.stroke(); label(c, 'Teslameter', nx + nw / 2, ty + 12, COL.ink2, 11, 'center'); lcd(c, nx + nw * 0.12, ty + 0.55 * u, nw * 0.76, 1.1 * u, s.rt + ' mT', '#8cff9b'); }
+    }
+    /* Kabel */
+    labSolution(c, s, T, [['Np', 'Ap'], ['Am', 'L2'], ['L1', 'Nm']], W, H);
+    var colors = ['#d65a4a', '#e9eef7', '#ffd24a', '#6fb7ff', '#9aa6bb'];
+    s.wires.forEach(function (w, k) { M5V.cable(c, T[w[0]], T[w[1]], colors[k % colors.length], 4.5); });
+    if (s.drag && s.cur) M5V.cable(c, T[s.drag.from], s.cur, 'rgba(233,238,247,.7)', 3.5, true);
+    /* Buchsen */
+    for (var k in T) {
+      var t = T[k], used = s.wires.some(function (w) { return w[0] === k || w[1] === k; }), hot = s.sel === k || (s.drag && s.drag.from === k);
+      c.fillStyle = '#05080f'; c.beginPath(); c.arc(t.x, t.y, 9, 0, 7); c.fill();
+      c.strokeStyle = t.col; c.lineWidth = used ? 3.5 : 2.5; c.beginPath(); c.arc(t.x, t.y, 8, 0, 7); c.stroke();
+      if (hot) { c.strokeStyle = '#ffd24a'; c.lineWidth = 2; c.beginPath(); c.arc(t.x, t.y, 14, 0, 7); c.stroke(); }
+      if (k === 'L1' || k === 'L2') label(c, t.n, t.x, t.y - 17, '#e8a36a', 10, 'center');
+      else label(c, t.n, t.x, t.y + (k.charAt(0) === 'N' ? 18 : -17), t.col, 13, 'center');
+    }
+    /* Schaltskizze bzw. F-I-Diagramm */
+    if (!narrow) {
+      var dx = W * 0.03, dy = H * 0.10, dw = W * 0.25, dh = H * 0.46;
+      if (s.v.plan || !s.ok) { if (s.v.plan) M5V.plan(c, dx, dy, dw, dh); }
+      else M5V.diagram(c, s, dx, dy, dw, dh);
+    }
+  },
+  plan: function (c, x, y, w, h) {
+    label(c, 'Schaltskizze (Reihenschaltung)', x, y - 14, COL.ink2, 12, 'left');
+    var l = x + 10, r = x + w - 10, t = y + 22, b = y + h - 18, mx = (l + r) / 2, my = (t + b) / 2;
+    c.strokeStyle = '#cfd6e2'; c.lineWidth = 2; c.beginPath(); c.moveTo(l, my - 14); c.lineTo(l, t); c.lineTo(mx - 16, t); c.moveTo(mx + 16, t); c.lineTo(r, t); c.lineTo(r, my - 16); c.moveTo(r, my + 16); c.lineTo(r, b); c.lineTo(l, b); c.lineTo(l, my + 14); c.stroke();
+    c.beginPath(); c.moveTo(l - 12, my - 14); c.lineTo(l + 12, my - 14); c.moveTo(l - 6, my + 14); c.lineTo(l + 6, my + 14); c.stroke();
+    label(c, '+', l - 20, my - 14, '#d65a4a', 13, 'center'); label(c, '−', l - 20, my + 14, '#9aa6bb', 13, 'center'); label(c, 'Netzgerät', l + 6, my, COL.ink3, 10, 'left');
+    c.beginPath(); c.arc(mx, t, 14, 0, 7); c.fillStyle = '#0c1424'; c.fill(); c.stroke(); label(c, 'A', mx, t, '#8cff9b', 13, 'center'); label(c, 'Amperemeter', mx, t - 22, COL.ink3, 10, 'center');
+    roundRect(c, r - 12, my - 16, 24, 32, 3); c.fillStyle = '#5a3a1c'; c.fill(); c.strokeStyle = '#e8a36a'; c.stroke(); label(c, 'Leiter', r - 18, my, COL.ink3, 10, 'right');
+  },
+  diagram: function (c, s, dx, dy, dw, dh) {
+    var i, ox = dx + 38, oy = dy + dh - 26, pw = dw - 46, ph = dh - 44, rows = s.rows, Fm = 0;
+    rows.forEach(function (r) { Fm = Math.max(Fm, M5V.rowF(r)); });
+    var Fmax = Math.max(10, Math.ceil(Fm * 1.25 / 10) * 10);
+    label(c, 'F-I-Diagramm', dx, dy - 14, COL.ink2, 12, 'left');
+    c.strokeStyle = COL.line2; c.lineWidth = 1;
+    for (i = 0; i <= 6; i += 1) { var gx = ox + pw * i / 6; c.beginPath(); c.moveTo(gx, oy); c.lineTo(gx, oy - ph); c.stroke(); label(c, String(i), gx, oy + 11, COL.ink3, 10, 'center'); }
+    for (i = 0; i <= 4; i++) { var gy = oy - ph * i / 4; c.beginPath(); c.moveTo(ox, gy); c.lineTo(ox + pw, gy); c.stroke(); label(c, nf(Fmax * i / 4, 0), ox - 5, gy, COL.ink3, 10, 'right'); }
+    c.strokeStyle = COL.ink2; c.lineWidth = 1.5; c.beginPath(); c.moveTo(ox, oy - ph); c.lineTo(ox, oy); c.lineTo(ox + pw, oy); c.stroke();
+    label(c, 'I in A', ox + pw, oy + 24, COL.ink2, 10, 'right'); label(c, 'F in mN', dx, dy + 4, COL.ink2, 10, 'left');
+    rows.forEach(function (r) { var p = [ox + pw * r.I / 6, oy - ph * M5V.rowF(r) / Fmax]; c.fillStyle = r.mag === 'a' ? '#ffb648' : '#7ef7c8'; c.beginPath(); c.arc(p[0], p[1], 3.6, 0, 7); c.fill(); });
+    var same = rows.filter(function (r) { return r.mag === rows[0].mag && r.l === rows[0].l; });
+    if (s.v.ausw && same.length >= 2) { var sxy = 0, sxx = 0; same.forEach(function (r) { sxy += r.I * M5V.rowF(r); sxx += r.I * r.I; }); var sl = sxy / sxx; c.setLineDash([5, 4]); c.strokeStyle = 'rgba(255,255,255,.55)'; c.lineWidth = 1.3; c.beginPath(); c.moveTo(ox, oy); c.lineTo(ox + pw, oy - ph * Math.min(sl * 6, Fmax) / Fmax); c.stroke(); c.setLineDash([]); label(c, 'F/I = ' + nf(sl, 2) + ' mN/A', ox + pw * 0.04, oy - ph, '#fff', 10, 'left'); }
+  }
+};
+
+/* =====================================================================
+   VIRTUELLES EXPERIMENT: Magnetfeld einer Spule mit Geraeten (Entsprechung zu AB_EMF_03).
+   Netzgeraet, Amperemeter, Spule, Hallsonde (axial, verschiebbar) mit Teslameter.
+   B auf der Achse einer endlichen Spule: B = mu0*n*I/(2l) * [ (x+l/2)/sqrt((x+l/2)^2+R^2) - (x-l/2)/sqrt((x-l/2)^2+R^2) ].
+   Das Teslameter zeigt zusaetzlich das Erdfeld (0,02 mT) bis es genullt wird.
+   Technischer Strom tritt bei S1 ein  =>  B zeigt nach rechts (positive Anzeige).
+   ===================================================================== */
+var M4V_PARTNER = { Np: 'Nm', Nm: 'Np', Ap: 'Am', Am: 'Ap', S1: 'S2', S2: 'S1' };
+var M4V = {
+  roStrip: true,
+  aspect: 0.56,
+  ctl: [
+    { id: 'gAuf', g: 'Aufbau', items: [
+      { t: 'html', k: 'how', html: '<div class="note"><b>Kurzanleitung</b><ol style="margin:.4em 0 0;padding-left:1.1em"><li>Lege mit Maus oder Finger <b>drei Kabel</b> von Buchse zu Buchse: Netzgerät → Amperemeter → Spule → zurück zum Netzgerät.</li><li>Das Amperemeter gehört <b>in Reihe</b>. Der Strom fließt an der roten Buchse (+) hinein.</li><li>Schalte das Netzgerät ein. Dann erscheinen die Regler.</li><li><b>Nulle das Teslameter bei I = 0</b>, stelle I ein, verschiebe die Hallsonde und notiere Messwerte.</li></ol></div>' },
+      { t: 'btn', k: 'tip', nm: 'Tipp zur Schaltung', act: function (s) { M4V.tip(s); } },
+      { t: 'btn', k: 'clrw', nm: 'Alle Kabel entfernen', act: function (s) { s.wires = []; s.sel = null; M4V.recheck(s, true); } },
+      { t: 'chip', k: 'on', nm: 'Netzgerät einschalten', val: false, show: function (s) { return s.ok; } },
+      { t: 'html', k: 'msg', html: '<div class="note" id="m4vmsg">Baue zuerst die Schaltung auf. Beginne am roten Pluspol des Netzgeräts.</div>' }] },
+    { id: 'gNet', g: 'Netzgerät', show: function (s) { return s.ok && s.v.on; }, items: [
+      { t: 'range', k: 'I', nm: 'Stromstärke am Netzgerät', min: 0, max: 5, step: 0.25, val: 0, fmt: function (v) { return nf(v, 2) + ' A'; } }] },
+    { id: 'gSpu', g: 'Spule', show: function (s) { return s.ok && s.v.on; }, items: [
+      { t: 'seg', k: 'n', nm: 'Windungszahl n', val: 500, opts: [[250, '250'], [500, '500'], [1000, '1000']] },
+      { t: 'seg', k: 'len', nm: 'Länge ℓ der Spule', val: 20, opts: [[10, '10 cm'], [20, '20 cm'], [30, '30 cm']] },
+      { t: 'seg', k: 'dia', nm: 'Durchmesser d (Querschnitt)', val: 3, opts: [[3, '3 cm'], [5, '5 cm']] }] },
+    { id: 'gSon', g: 'Hallsonde und Teslameter', show: function (s) { return s.ok && s.v.on; }, items: [
+      { t: 'range', k: 'x', nm: 'Position der Sonde (0 = Spulenmitte)', min: -22, max: 22, step: 0.5, val: 0, fmt: function (v) { return nf(v, 1) + ' cm'; } },
+      { t: 'btn', k: 'zero', nm: 'Teslameter nullen', act: function (s) { M4V.zero(s); } }] },
+    { id: 'gMes', g: 'Messen', show: function (s) { return s.ok && s.v.on; }, items: [
+      { t: 'btn', k: 'rec', nm: 'Messwert in die Tabelle', primary: true, act: function (s) { M4V.record(s); } },
+      { t: 'btn', k: 'clr', nm: 'Tabelle leeren', act: function (s) { s.rows = []; M4V.table(s); } },
+      { t: 'chip', k: 'ausw', nm: 'Auswertung zeigen', val: false },
+      { t: 'chip', k: 'pole', nm: 'Pole der Spule zeigen', val: false }] }
+  ],
+  legend: [['sw', '#e8a36a', 'Spule (Windungen)'], ['sw', '#ffd24a', 'Hallsonde'], ['sw', '#8cff9b', 'Anzeigen der Geräte'], ['l', COL.bfl, 'Magnetfeld auf der Achse']],
+  init: function (s) { s.rows = []; s.tmr = 0; s.rI = 0; s.rB = 0; s.wires = []; s.sel = null; s.drag = null; s.cur = null; s.ok = false; s.pol = 1; s.tipn = 0; s.fails = 0; s.showSol = false; s.zeroOff = 0; s.zeroed = false; s.v.on = false; setTimeout(function () { M4V.table(s); }, 0); },
+  change: function (s, k) {
+    if (k === 'ausw') M4V.table(s);
+    if (k === 'on') { s.tmr = 0; var m = $('#m4vmsg'); if (m) m.innerHTML = s.v.on ? 'Das Netzgerät ist an. Das Teslameter zeigt schon das Erdfeld: Nulle es zuerst bei I = 0.' : 'Das Netzgerät ist aus.'; }
+    s.tmr = 0;
+  },
+  Ieff: function (s) { return s.ok && s.v.on ? s.v.I : 0; },
+  /* Flussdichte auf der Achse in mT (mit Vorzeichen der Polung) */
+  Bax: function (s, xcm) {
+    var mu0 = 1.2566e-6, L = s.v.len / 100, R = s.v.dia / 200, x = xcm / 100, I = M4V.Ieff(s);
+    var f = (x + L / 2) / Math.sqrt(Math.pow(x + L / 2, 2) + R * R) - (x - L / 2) / Math.sqrt(Math.pow(x - L / 2, 2) + R * R);
+    return s.pol * mu0 * s.v.n * I / (2 * L) * f * 1e3;
+  },
+  /* ---------- Verkabelung ---------- */
+  geo: function (s) {
+    var W = s.W, H = s.H, u = Math.min(W / 16, H / 9), narrow = W < 640, cx = W * (narrow ? 0.34 : 0.36), floor = H * 0.90, sc = 0.2 * u;
+    var nx = W * (narrow ? 0.66 : 0.70), nw = W * (narrow ? 0.32 : 0.27), ny = H * 0.02, nh = H * 0.22, ay = H * 0.36, ah = 1.85 * u, py = H * 0.68;
+    var half = s.v.len / 2 * sc, Rv = Math.max(0.55 * u, s.v.dia / 2 * sc * 1.6), ty = H * 0.58;
+    return { W: W, H: H, u: u, narrow: narrow, cx: cx, floor: floor, sc: sc, nx: nx, nw: nw, ny: ny, nh: nh, ay: ay, ah: ah, py: py, half: half, Rv: Rv, ty: ty,
+      T: { Np: { x: nx + 0.28 * nw, y: ny + nh, col: '#d65a4a', n: '+' }, Nm: { x: nx + 0.72 * nw, y: ny + nh, col: '#9aa6bb', n: '−' },
+           Ap: { x: nx + 0.28 * nw, y: ay, col: '#d65a4a', n: '+' }, Am: { x: nx + 0.72 * nw, y: ay, col: '#9aa6bb', n: '−' },
+           S1: { x: cx - half, y: py + Rv + 0.9 * u, col: '#e8a36a', n: 'links' }, S2: { x: cx + half, y: py + Rv + 0.9 * u, col: '#e8a36a', n: 'rechts' } } };
+  },
+  hit: function (s, X, Y) { var g = M4V.geo(s), best = null, bd = 22; for (var k in g.T) { var d = Math.hypot(X - g.T[k].x, Y - g.T[k].y); if (d < bd) { bd = d; best = k; } } return best; },
+  addWire: function (s, a, b) {
+    if (a === b) return;
+    s.wires = s.wires.filter(function (w) { return w[0] !== a && w[1] !== a && w[0] !== b && w[1] !== b; });
+    s.wires.push([a, b]); M4V.recheck(s, true); labFail(s, M4V, a, b, '#m4vmsg', 'Netzgerät (+) → Amperemeter (+), Amperemeter (−) → Spule „links“, Spule „rechts“ → Netzgerät (−).');
+  },
+  down: function (s, X, Y) {
+    var t = M4V.hit(s, X, Y); if (!t) { s.sel = null; return false; }
+    if (s.sel && s.sel !== t) { M4V.addWire(s, s.sel, t); s.sel = null; s.drag = null; return true; }
+    var w = null; s.wires.forEach(function (q) { if (q[0] === t || q[1] === t) w = q; });
+    if (w) { s.wires = s.wires.filter(function (q) { return q !== w; }); s.drag = { from: w[0] === t ? w[1] : w[0], picked: true }; M4V.recheck(s, false); }
+    else s.drag = { from: t, picked: false };
+    s.cur = { x: X, y: Y }; s.sel = null; return true;
+  },
+  move: function (s, X, Y) { if (s.drag) s.cur = { x: X, y: Y }; },
+  up: function (s) {
+    if (!s.drag) return;
+    var t = s.cur ? M4V.hit(s, s.cur.x, s.cur.y) : null, f = s.drag.from;
+    if (t && t !== f) M4V.addWire(s, f, t);
+    else if (!s.drag.picked && (!t || t === f)) s.sel = f;
+    s.drag = null; s.cur = null; M4V.recheck(s, true);
+  },
+  evalCircuit: function (s) {
+    var W = s.wires, conn = {}, i, dev = function (t) { return t.charAt(0); };
+    for (i = 0; i < W.length; i++) {
+      var a = W[i][0], b = W[i][1];
+      if (M4V_PARTNER[a] === b) {
+        var d = dev(a);
+        return { ok: false, msg: d === 'N' ? 'Kurzschluss! Das Kabel verbindet Plus und Minus des Netzgeräts direkt. Das darf nie passieren.' : d === 'A' ? 'Dieses Kabel überbrückt das Amperemeter. Dann fließt der Strom am Gerät vorbei und es misst nichts.' : 'Dieses Kabel überbrückt die Spule. Dann fließt der Strom an den Windungen vorbei und es entsteht kein Magnetfeld.' };
+      }
+      conn[a] = b; conn[b] = a;
+    }
+    if (!W.length) return { ok: false, msg: 'Baue zuerst die Schaltung auf. Beginne am roten Pluspol des Netzgeräts.' };
+    if (W.length < 3) return { ok: false, msg: 'Es fehlen noch ' + (3 - W.length) + ' Kabel. Der Strom muss vom Pluspol durch alle Geräte zurück zum Minuspol fließen können.' };
+    var x1 = conn.Np, x2 = conn[M4V_PARTNER[x1]], x3 = conn[M4V_PARTNER[x2]];
+    if (x3 !== 'Nm') return { ok: false, msg: 'Der Stromkreis ist noch nicht geschlossen. Prüfe, ob jede Buchse genau ein Kabel hat.' };
+    var am = dev(x1) === 'A' ? x1 : x2, sp = dev(x1) === 'S' ? x1 : x2;
+    if (am === 'Am') return { ok: false, msg: 'Das Amperemeter ist verpolt: Der Strom muss an der roten Buchse (+) hineinfließen. Tausche die beiden Kabel am Amperemeter.' };
+    return { ok: true, pol: sp === 'S1' ? 1 : -1, msg: 'Die Schaltung ist richtig: Netzgerät → Amperemeter → Spule → Netzgerät. Schalte jetzt das Netzgerät ein.' };
+  },
+  recheck: function (s, show) {
+    var r = M4V.evalCircuit(s); s.ok = r.ok; if (r.ok) s.pol = r.pol;
+    if (!r.ok) { s.v.on = false; s.v.I = 0; }
+    if (show) { var m = $('#m4vmsg'); if (m) m.innerHTML = r.msg; }
+    s.updCtls(); s.updLegend();
+  },
+  tip: function (s) {
+    var tips = ['Ein Stromkreis muss geschlossen sein: Der Strom fließt vom Pluspol durch alle Geräte zurück zum Minuspol.',
+      'Reihenschaltung: Netzgerät (+) → Amperemeter (+), Amperemeter (−) → eine Buchse der Spule, andere Buchse der Spule → Netzgerät (−).',
+      'Das Teslameter muss nicht verkabelt werden: Die Hallsonde steckt schon in der Spule.',
+      'Vertauschst du später die beiden Kabel an der Spule, kehrt sich das Magnetfeld um und das Teslameter zeigt ein Minus.'];
+    var m = $('#m4vmsg'); if (m) m.innerHTML = tips[s.tipn % tips.length]; s.tipn++;
+  },
+  /* ---------- Messung ---------- */
+  raw: function (s) { return M4V.Bax(s, s.v.x) + 0.02; },
+  zero: function (s) {
+    var g = (Math.random() + Math.random() + Math.random() - 1.5) / 1.5, m = $('#m4vmsg');
+    s.zeroOff = M4V.raw(s); s.zeroed = true; s.tmr = 0;
+    if (m) m.innerHTML = M4V.Ieff(s) > 0 ? 'Genullt, aber der Strom war an: Das Feld der Spule wird jetzt mit abgezogen. Besser: I = 0 einstellen und erneut nullen.' : 'Teslameter genullt. Jetzt zeigt es bei I = 0 den Wert 0,00 mT.';
+  },
+  measure: function (s) {
+    var g = function () { return (Math.random() + Math.random() + Math.random() - 1.5) / 1.5; };
+    s.rI = M4V.Ieff(s) > 0 ? Math.max(0, M4V.Ieff(s) + 0.01 * g()) : 0;
+    s.rB = Math.round((M4V.raw(s) - s.zeroOff + 0.004 * g()) * 100) / 100;
+  },
+  step: function (s, dt) { s.tmr -= dt; if (s.tmr > 0) return; s.tmr = 0.45; M4V.measure(s); },
+  record: function (s) {
+    var msg = $('#m4vmsg'); M4V.measure(s);
+    if (M4V.Ieff(s) <= 0) { if (msg) msg.innerHTML = 'Bei I = 0 gibt es nichts zu messen. Stelle eine Stromstärke ein.'; return; }
+    if (s.rows.length >= 14) { if (msg) msg.innerHTML = 'Die Tabelle ist voll. Leere sie, um neu zu beginnen.'; return; }
+    s.rows.push({ I: s.rI, B: s.rB, n: s.v.n, l: s.v.len, d: s.v.dia, x: s.v.x, pol: s.pol });
+    if (msg) msg.innerHTML = 'Notiert: I = ' + nf(s.rI, 2) + ' A, B = ' + nf(s.rB, 2) + ' mT.' + (s.zeroed ? '' : ' Hinweis: Du hast das Teslameter nicht genullt. Es zeigt zusätzlich das Erdfeld von etwa 0,02 mT.');
+    M4V.table(s);
+  },
+  mu0: function (r) { return Math.abs(r.B) * 1e-3 / (r.n * r.I / (r.l / 100)) * 1e6; },   /* in 10^-6 Vs/(Am) */
+  table: function (s) {
+    var el = $('#m4vtab'); if (!el) return;
+    if (!s.rows.length) { el.innerHTML = '<p class="note" style="margin:0">Messtabelle: Noch keine Werte. Baue zuerst die Schaltung auf und nulle das Teslameter. Miss dann mindestens fünf Stromstärken in der Spulenmitte.</p>'; return; }
+    var A = s.v.ausw, h = '<div class="tbl"><table><tr><th>Nr.</th><th>n</th><th>ℓ in cm</th><th>d in cm</th><th>x in cm</th><th>I in A</th><th>B in mT</th>' + (A ? '<th>B/I in mT/A</th><th>n·I/ℓ in A/m</th><th>B·ℓ/(n·I) in 10⁻⁶ Vs/(Am)</th>' : '') + '</tr>';
+    s.rows.forEach(function (r, i) {
+      h += '<tr><td>' + (i + 1) + '</td><td>' + r.n + '</td><td>' + r.l + '</td><td>' + r.d + '</td><td>' + nf(r.x, 1) + '</td><td>' + nf(r.I, 2) + '</td><td>' + nf(r.B, 2) + '</td>' +
+        (A ? '<td>' + nf(r.B / r.I, 2) + '</td><td>' + nf(r.n * r.I / (r.l / 100), 0) + '</td><td>' + nf(M4V.mu0(r), 2) + '</td>' : '') + '</tr>';
+    });
+    h += '</table></div>';
+    if (A) h += '<p class="note" style="margin:6px 0 0">Zum Vergleich: \\(\\mu_0 = 1{,}257\\cdot10^{-6}\\,\\frac{\\mathrm{V\\,s}}{\\mathrm{A\\,m}}\\). Die Formel \\(B = \\mu_0\\,\\frac{n\\,I}{\\ell}\\) gilt für eine <b>lange</b> Spule in der Mitte. Misst du am Rand oder mit kurzer, dicker Spule, ist der Wert kleiner. Vergleiche Zeilen, die sich nur im Durchmesser d unterscheiden.</p>';
+    else h += '<p class="note" style="margin:6px 0 0">Tipp: Schalte „Auswertung zeigen“ ein. Rechne zuerst selbst: Wie groß ist \\(B\\) für \\(n = ' + s.rows[0].n + '\\), \\(\\ell = ' + s.rows[0].l + '\\,\\mathrm{cm}\\) und \\(I = ' + nf(s.rows[0].I, 2) + '\\,\\mathrm{A}\\)?</p>';
+    el.innerHTML = h; if (TEXQ) TEXQ(el);
+  },
+  read: function (s) {
+    if (!s.ok) return [['Schaltung', 'noch nicht fertig', '', 'warn'], ['Netzgerät', 'aus', '']];
+    if (!s.v.on) return [['Schaltung', 'in Ordnung', '', 'elec'], ['Netzgerät', 'aus: bitte einschalten', '', 'warn']];
+    return [['Amperemeter', nf(s.rI, 2), 'A', 'hot'], ['Teslameter', nf(s.rB, 2), 'mT', 'mag'], ['Sondenposition x', nf(s.v.x, 1), 'cm'], ['Teslameter genullt', s.zeroed ? 'ja' : 'nein', '', s.zeroed ? 'elec' : 'warn']];
+  },
+  /* ---------- Zeichnung ---------- */
+  draw: function (s, c, W, H) {
+    var G = M4V.geo(s), u = G.u, narrow = G.narrow, cx = G.cx, floor = G.floor, py = G.py, sc = G.sc, T = G.T, on = s.ok && s.v.on, act = M4V.Ieff(s) > 0, i;
+    var nx = G.nx, nw = G.nw, ny = G.ny, nh = G.nh, half = G.half, Rv = G.Rv, pxp = cx + s.v.x * sc;
+    c.fillStyle = '#0c1424'; c.fillRect(0, floor, W, H - floor); c.strokeStyle = COL.line2; c.lineWidth = 1; c.beginPath(); c.moveTo(0, floor); c.lineTo(W, floor); c.stroke();
+    /* Lineal ueber der Spule */
+    var ry = py - Rv - 0.9 * u; c.strokeStyle = COL.ink3; c.lineWidth = 1; c.beginPath(); c.moveTo(cx - 22 * sc, ry); c.lineTo(cx + 22 * sc, ry); c.stroke();
+    for (i = -20; i <= 20; i += 5) { c.beginPath(); c.moveTo(cx + i * sc, ry - 4); c.lineTo(cx + i * sc, ry + 4); c.stroke(); if (i % 10 === 0) label(c, String(i), cx + i * sc, ry - 12, COL.ink3, 9, 'center'); }
+    label(c, 'x in cm', cx + 22 * sc, ry - 12, COL.ink3, 9, 'left');
+    /* Spule */
+    var grd = c.createLinearGradient(0, py - Rv, 0, py + Rv); grd.addColorStop(0, 'rgba(232,163,106,.18)'); grd.addColorStop(1, 'rgba(232,163,106,.06)');
+    c.fillStyle = grd; c.fillRect(cx - half, py - Rv, 2 * half, 2 * Rv); c.strokeStyle = '#8a6a4a'; c.lineWidth = 1.5; c.strokeRect(cx - half, py - Rv, 2 * half, 2 * Rv);
+    var nl = Math.min(34, Math.round(s.v.n / 18)); c.strokeStyle = '#e8a36a'; c.lineWidth = 2.2;
+    for (i = 0; i < nl; i++) { var wxp = cx - half + (i + 0.5) * 2 * half / nl; c.beginPath(); c.moveTo(wxp - 3, py - Rv); c.lineTo(wxp + 3, py + Rv); c.stroke(); }
+    label(c, 'Spule n = ' + s.v.n + ', ℓ = ' + s.v.len + ' cm, d = ' + s.v.dia + ' cm', cx, py + Rv + 0.45 * u, COL.ink2, 10, 'center');
+    if (s.v.pole && act) { var nR = s.pol > 0; label(c, nR ? 'S' : 'N', cx - half - 12, py, nR ? COL.south : COL.north, 16, 'center'); label(c, nR ? 'N' : 'S', cx + half + 12, py, nR ? COL.north : COL.south, 16, 'center'); }
+    /* Feldpfeil innen */
+    if (act) { var fl = Math.min(half * 0.8, 1.6 * u) * (s.pol > 0 ? 1 : -1); arrow(c, cx - fl, py - Rv * 0.45, cx + fl, py - Rv * 0.45, COL.bfl, 2, 9); }
+    /* Hallsonde: Stab von der Spule zum Teslameter */
+    var tty = G.ty, tw = nw, th = 2.1 * u; c.strokeStyle = '#ffd24a'; c.lineWidth = 5; c.beginPath(); c.moveTo(pxp, py); c.lineTo(nx, py); c.stroke();
+    c.fillStyle = '#ffd24a'; c.fillRect(pxp - 3, py - 5, 6, 10); label(c, 'Hallsonde', pxp, py + 14, '#ffd24a', 10, 'center');
+    c.strokeStyle = 'rgba(0,0,0,.4)'; c.lineWidth = 1; c.beginPath(); c.moveTo(pxp, py + 2.5); c.lineTo(nx, py + 2.5); c.stroke();
+    /* Teslameter */
+    roundRect(c, nx, tty, tw, th, 7); c.fillStyle = '#1a2538'; c.fill(); c.strokeStyle = '#7d8798'; c.lineWidth = 1.5; c.stroke(); label(c, 'Teslameter', nx + nw / 2, tty + 12, COL.ink2, 11, 'center');
+    lcd(c, nx + nw * 0.12, tty + 0.55 * u, nw * 0.76, 1.2 * u, on ? nf(s.rB, 2) + ' mT' : '– – –', on ? '#8cff9b' : '#6b7589');
+    /* Netzgeraet */
+    roundRect(c, nx, ny, nw, nh, 8); var ng = c.createLinearGradient(0, ny, 0, ny + nh); ng.addColorStop(0, '#2a3548'); ng.addColorStop(1, '#161e2e'); c.fillStyle = ng; c.fill(); c.strokeStyle = on ? '#6fbf8a' : '#4a5a74'; c.lineWidth = 1.5; c.stroke();
+    label(c, 'Netzgerät', nx + nw / 2, ny + 13, COL.ink2, 12, 'center');
+    lcd(c, nx + nw * 0.12, ny + nh * 0.22, nw * 0.76, nh * 0.30, on ? 'I = ' + nf(s.v.I, 2) + ' A' : (s.ok ? 'AUS' : '– – –'), on ? '#ffd24a' : '#6b7589');
+    var kx = nx + nw / 2, ky = ny + nh * 0.72, kr = Math.min(nh * 0.14, 16), kang = (-135 + (on ? s.v.I : 0) / 5 * 270) * Math.PI / 180;
+    c.fillStyle = '#3a475e'; c.beginPath(); c.arc(kx, ky, kr, 0, 7); c.fill(); c.strokeStyle = '#8a97ad'; c.lineWidth = 2; c.stroke(); c.strokeStyle = '#ffd24a'; c.beginPath(); c.moveTo(kx, ky); c.lineTo(kx + Math.sin(kang) * kr * 0.85, ky - Math.cos(kang) * kr * 0.85); c.stroke();
+    /* Amperemeter */
+    roundRect(c, nx, G.ay, nw, G.ah, 6); c.fillStyle = '#1a2538'; c.fill(); c.strokeStyle = '#7d8798'; c.lineWidth = 1.5; c.stroke();
+    label(c, 'Amperemeter', nx + nw / 2, G.ay + 13, COL.ink3, 10, 'center');
+    lcd(c, nx + nw * 0.12, G.ay + 22, nw * 0.76, G.ah - 30, nf(s.rI, 2) + ' A', '#8cff9b');
+    /* Kabel und Buchsen */
+    labSolution(c, s, T, [['Np', 'Ap'], ['Am', 'S1'], ['S2', 'Nm']], W, H);
+    var colors = ['#d65a4a', '#e9eef7', '#ffd24a', '#6fb7ff', '#9aa6bb'];
+    s.wires.forEach(function (w, k) { M5V.cable(c, T[w[0]], T[w[1]], colors[k % colors.length], 4.5); });
+    if (s.drag && s.cur) M5V.cable(c, T[s.drag.from], s.cur, 'rgba(233,238,247,.7)', 3.5, true);
+    for (var k in T) {
+      var t = T[k], used = s.wires.some(function (w) { return w[0] === k || w[1] === k; }), hot = s.sel === k || (s.drag && s.drag.from === k);
+      c.fillStyle = '#05080f'; c.beginPath(); c.arc(t.x, t.y, 9, 0, 7); c.fill();
+      c.strokeStyle = t.col; c.lineWidth = used ? 3.5 : 2.5; c.beginPath(); c.arc(t.x, t.y, 8, 0, 7); c.stroke();
+      if (hot) { c.strokeStyle = '#ffd24a'; c.lineWidth = 2; c.beginPath(); c.arc(t.x, t.y, 14, 0, 7); c.stroke(); }
+      if (k.charAt(0) === 'S') label(c, t.n, t.x, t.y + 18, '#e8a36a', 10, 'center');
+      else label(c, t.n, t.x, t.y + (k.charAt(0) === 'N' ? 18 : -17), t.col, 13, 'center');
+    }
+    /* B-I-Diagramm */
+    if (!narrow && s.ok) M4V.diagram(c, s, W * 0.03, H * 0.10, W * 0.25, H * 0.34);
+  },
+  diagram: function (c, s, dx, dy, dw, dh) {
+    var i, ox = dx + 38, oy = dy + dh - 26, pw = dw - 46, ph = dh - 44, rows = s.rows, Bm = 0;
+    rows.forEach(function (r) { Bm = Math.max(Bm, Math.abs(r.B)); });
+    var Bmax = Math.max(2, Math.ceil(Bm * 1.25));
+    label(c, 'B-I-Diagramm', dx, dy - 14, COL.ink2, 12, 'left');
+    c.strokeStyle = COL.line2; c.lineWidth = 1;
+    for (i = 0; i <= 5; i++) { var gx = ox + pw * i / 5; c.beginPath(); c.moveTo(gx, oy); c.lineTo(gx, oy - ph); c.stroke(); label(c, String(i), gx, oy + 11, COL.ink3, 10, 'center'); }
+    for (i = 0; i <= 4; i++) { var gy = oy - ph * i / 4; c.beginPath(); c.moveTo(ox, gy); c.lineTo(ox + pw, gy); c.stroke(); label(c, nf(Bmax * i / 4, 1), ox - 5, gy, COL.ink3, 10, 'right'); }
+    c.strokeStyle = COL.ink2; c.lineWidth = 1.5; c.beginPath(); c.moveTo(ox, oy - ph); c.lineTo(ox, oy); c.lineTo(ox + pw, oy); c.stroke();
+    label(c, 'I in A', ox + pw, oy + 24, COL.ink2, 10, 'right'); label(c, 'B in mT', dx, dy + 4, COL.ink2, 10, 'left');
+    rows.forEach(function (r) { c.fillStyle = '#b48cff'; c.beginPath(); c.arc(ox + pw * r.I / 5, oy - ph * Math.abs(r.B) / Bmax, 3.6, 0, 7); c.fill(); });
+    var same = rows.filter(function (r) { return rows.length && r.n === rows[0].n && r.l === rows[0].l && r.d === rows[0].d && r.x === rows[0].x; });
+    if (s.v.ausw && same.length >= 2) { var sxy = 0, sxx = 0; same.forEach(function (r) { sxy += r.I * Math.abs(r.B); sxx += r.I * r.I; }); var sl = sxy / sxx; c.setLineDash([5, 4]); c.strokeStyle = 'rgba(255,255,255,.55)'; c.lineWidth = 1.3; c.beginPath(); c.moveTo(ox, oy); c.lineTo(ox + pw, oy - ph * Math.min(sl * 5, Bmax) / Bmax); c.stroke(); c.setLineDash([]); label(c, 'B/I = ' + nf(sl, 2) + ' mT/A', ox + pw * 0.04, oy - ph, '#fff', 10, 'left'); }
+  }
+};
+
 var M6 = {
   aspect: 0.72,
   ctl: [
@@ -2250,7 +2946,7 @@ var M7 = {
       { t: 'range', k: 'rate', nm: 'Änderungsrate |B′|', min: 0.05, max: 0.5, step: 0.05, val: 0.2, fmt: function (v) { return nf(v, 2) + ' T/s'; } }] },
     { g: 'Induktionsspule', items: [{ t: 'range', k: 'n', nm: 'Windungszahl n', min: 1, max: 200, step: 1, val: 100, fmt: function (v) { return v; } }] }
   ],
-  legend: [['l', COL.bfl, 'Magnetfeld ⊗ in die Ebene'], ['l', '#e8a36a', 'Leiterschleife'], ['l', COL.equi, 'Fluss Φ'], ['l', COL.probe, 'induzierte Spannung'], ['l', COL.force, 'Induktionsstrom (Lenz)']],
+  legend: [['l', COL.bfl, 'Magnetfeld ⊗ in die Ebene'], ['l', '#e8a36a', 'Leiterschleife'], ['l', COL.equi, 'Fluss Φ'], ['l', COL.probe, 'induzierte Spannung'], ['l', COL.force, 'Elektronenbewegung im Ring (Lenz)']],
   init: function (s) { s.xL = -8; s.auto = false; s.Bt = 0.3; s.tr = []; s.U = 0; s.Phi = 0; s.lastPhi = null; s.vx = 0; },
   layout: function (s) { s.sc = s.W / 34; s.ox = 10 * s.sc; s.oy = s.H * 0.27; },
   change: function (s, k) { if (k === 'mode') { s.tr = []; s.lastPhi = null; s.auto = false; if (s.v.mode === 'B') { s.xL = 3; } else { s.xL = -8; } } },
@@ -2291,12 +2987,12 @@ var M7 = {
     var ins = M7.overlap(s.xL);
     if (ins > 0) { var i0 = wpx(s, Math.max(s.xL, 0), LOOP_B / 2), i1 = wpx(s, Math.min(s.xL + LOOP_A, FIELD_X), -LOOP_B / 2); c.fillStyle = 'rgba(56,217,188,.18)'; c.fillRect(i0[0], i0[1], i1[0] - i0[0], i1[1] - i0[1]); }
     label(c, 'n = ' + s.v.n, a[0], a[1] - 10, '#e8a36a', 11);
-    /* Lenz: Induktionsstrom und sein Feld */
+    /* Lenz: Der Induktionsstrom erzeugt ein Gegenfeld. Gezeichnet ist die Bewegung der ELEKTRONEN im Ring (physikalische Stromrichtung, entgegengesetzt zur technischen). */
     var Ulim = 1e-4 * s.v.n;
     if (Math.abs(s.U) > Ulim) {
       var ccw = s.U < 0;   /* Fluss (in die Ebene) waechst -> Gegenfeld aus der Ebene -> Strom gegen den Uhrzeigersinn */
       var cx = (a[0] + b[0]) / 2, cy = (a[1] + b[1]) / 2, wq = (b[0] - a[0]) / 2, hq = (b[1] - a[1]) / 2;
-      var segs = ccw ? [[cx + 10, a[1], cx - 10, a[1]], [a[0], cy - 8, a[0], cy + 8], [cx - 10, b[1], cx + 10, b[1]], [b[0], cy + 8, b[0], cy - 8]]
+      var segs = !ccw ? [[cx + 10, a[1], cx - 10, a[1]], [a[0], cy - 8, a[0], cy + 8], [cx - 10, b[1], cx + 10, b[1]], [b[0], cy + 8, b[0], cy - 8]]
                      : [[cx - 10, a[1], cx + 10, a[1]], [b[0], cy - 8, b[0], cy + 8], [cx + 10, b[1], cx - 10, b[1]], [a[0], cy + 8, a[0], cy - 8]];
       segs.forEach(function (q) { arrow(c, q[0], q[1], q[2], q[3], COL.force, 3, 10); });
       c.fillStyle = '#03050a'; c.beginPath(); c.arc(cx, cy, 11, 0, 7); c.fill();
@@ -2512,7 +3208,7 @@ var M9 = {
     if (m === 'wien') return [['sw', COL.pos, 'Platte +'], ['sw', COL.neg, 'Platte −'], ['l', COL.bfl, 'B ⊗ in die Ebene'], ['l', '#58b0ff', 'langsam'], ['l', '#ff6954', 'schnell']];
     if (m === 'ms') return [['l', COL.bfl, 'B₂ ⊗ in die Ebene'], ['l', COL.ink2, 'Detektor (Fotoplatte)']].concat(ISO[s.v.smp].map(function (x, i) { return ['l', ISOCOL[i], x[0]]; }));
     if (m === 'zyk') return [['sw', COL.metal, 'D-Elektroden'], ['l', COL.bfl, 'B ⊗ in die Ebene'], ['l', COL.pos, 'Protonenbahn']];
-    return [['l', COL.bfl, 'B ⊗ in die Ebene'], ['sw', COL.neg, 'Elektronen'], ['l', COL.efl, 'Hallfeld E_H'], ['l', COL.acc, 'technische Stromrichtung']];
+    return [['l', COL.bfl, 'B ⊗ in die Ebene'], ['sw', COL.neg, 'Elektronen'], ['l', COL.efl, 'Hallfeld E_H'], ['l', COL.neg, 'Bewegungsrichtung der Elektronen']];
   },
   init: function (s) { s.ps = []; s.wn = 0; s.wp = 0; s.sp = 0; s.ions = []; s.hits = {}; s.isp = 0; M9.zReset(s); s.hs = 0; s.he = []; },
   change: function (s, k) { if (k === 'smp' || k === 'vm' || k === 'B2') { s.hits = {}; s.ions = []; } if (k === 'Bz' || k === 'Uz' || k === 'mis') M9.zReset(s); if (k === 'E' || k === 'B') { s.wn = 0; s.wp = 0; } },
@@ -2651,8 +3347,9 @@ var M9 = {
     c.fillStyle = s.v.mat === 'hl' ? '#2b3446' : '#5a3a1c'; c.fillRect(cx - L / 2, cy - bw / 2, L, bw);
     c.globalAlpha = clamp(s.v.Bh / 300, 0.15, 1); fieldMarks(c, cx - L / 2, cy - bw / 2 - 30, cx + L / 2, cy + bw / 2 + 30, -1, 30, COL.bfl, 4); c.globalAlpha = 1;
     c.strokeStyle = COL.ink3; c.lineWidth = 1.5; c.strokeRect(cx - L / 2, cy - bw / 2, L, bw);
-    if (s.v.Ih > 0) arrow(c, cx - L / 2 - 60, cy, cx - L / 2 - 8, cy, COL.acc, 3, 10), arrow(c, cx + L / 2 + 8, cy, cx + L / 2 + 60, cy, COL.acc, 3, 10);
-    label(c, 'I', cx - L / 2 - 34, cy - 14, COL.acc, 13, 'center');
+    /* physikalische Stromrichtung: Die Elektronen laufen von rechts nach links durch das Plaettchen */
+    if (s.v.Ih > 0) arrow(c, cx + L / 2 + 60, cy, cx + L / 2 + 8, cy, COL.neg, 3, 10), arrow(c, cx - L / 2 - 8, cy, cx - L / 2 - 60, cy, COL.neg, 3, 10);
+    label(c, 'e⁻', cx - L / 2 - 34, cy - 14, COL.neg, 13, 'center');
     /* Elektronen */
     c.fillStyle = COL.neg; s.he.forEach(function (e) { c.beginPath(); c.arc(cx + e.x * L, cy - e.y * bw, 2.6, 0, 7); c.fill(); });
     /* Randladungen */
@@ -2934,7 +3631,7 @@ var MC = [
   ['In Spule 2 ist B halb so groß.',0,'Für eine lange Spule hängt B nur von der Windungsdichte und vom Strom ab.'],
   ['In Spule 2 ist B viermal so groß.',0,'Der Durchmesser spielt für B in der langen Spule keine Rolle.']]),
  mc('bm5','bfeld','I','Welche Form haben die magnetischen Feldlinien um einen langen geraden Leiter?',[
-  ['konzentrische Kreise um den Leiter',1,'Richtig: Die Richtung ergibt die Rechte-Faust-Regel.'],
+  ['konzentrische Kreise um den Leiter',1,'Richtig: Die Richtung ergibt die Linke-Faust-Regel (Daumen = Bewegung der Elektronen).'],
   ['Geraden, die vom Leiter weg zeigen',0,'Strahlenförmig ist das elektrische Feld einer Punktladung.'],
   ['Geraden parallel zum Leiter',0,'Kompassnadeln um einen Leiter stellen sich tangential zu Kreisen ein.'],
   ['Es gibt kein Feld, solange kein Magnet in der Nähe ist.',0,'Jeder Strom erzeugt ein Magnetfeld (Ørsted).']]),
@@ -2953,7 +3650,17 @@ var MC = [
   ['Beide haben nur einen Pol, wenn man sie in der Mitte durchschneidet.',0,'Jedes Stück eines Magneten hat wieder Nord- und Südpol. Einzelne Magnetpole gibt es nicht.'],
   ['Bei beiden enden die Feldlinien am Südpol.',0,'Magnetische Feldlinien sind geschlossen. Sie laufen innen weiter zum Nordpol.'],
   ['Beide wirken nur auf Eisen, nicht auf andere Magnete.',0,'Beide ziehen Eisen an und üben auch Kräfte auf andere Magnete aus: Gleichnamige Pole stoßen sich ab.']]),
+ mc('bm9','bfeld','II','Eine lange Spule wird durch eine andere mit doppeltem Durchmesser ersetzt (also vierfache Querschnittsfläche). Windungszahl, Länge und Stromstärke bleiben gleich. Wie ändert sich die Flussdichte in der Spulenmitte?',[
+  ['Sie bleibt gleich.',1,T`Richtig: \(B = \mu_0\,\frac{n\,I}{\ell}\) enthält weder Durchmesser noch Querschnittsfläche. Probiere es mit dem Regler „Spulendurchmesser“ im Versuch aus: Die Hallsonde zeigt immer denselben Wert.`],
+  ['Sie wird viermal so groß.',0,'Die Querschnittsfläche steht nicht in der Formel. Bei dickerer Spule bleibt die Windungsdichte n/ℓ gleich, und nur sie zählt.'],
+  ['Sie wird doppelt so groß.',0,'Der Durchmesser geht nicht in B ein.'],
+  ['Sie wird nur ein Viertel so groß.',0,T`Eine größere Fläche ändert nicht die Flussdichte \(B\) im Inneren. Größer wird nur der magnetische Fluss \(\Phi = B\cdot A\).`]]),
  /* Lorentzkraft */
+ mc('lm6','lorentz','II','Ein Leiterstück im Magnetfeld wird durch einen doppelt so dicken Draht aus demselben Metall ersetzt. Die Länge im Feld und die Stromstärke bleiben gleich. Wie ändert sich die Kraft?',[
+  ['Sie bleibt gleich.',1,T`Richtig: \(F = I\cdot\ell\cdot B\). Der Querschnitt steht nicht in der Formel. Im dickeren Draht sind mehr Elektronen unterwegs, aber jedes driftet langsamer, denn die Stromstärke bleibt gleich. Beides hebt sich auf.`],
+  ['Sie wird viermal so groß.',0,'Mehr Querschnitt bedeutet mehr Elektronen. Bei gleicher Stromstärke driften sie aber langsamer, das hebt sich auf.'],
+  ['Sie wird doppelt so groß.',0,'Die Dicke des Drahtes geht nicht in die Kraft ein. Probiere den Regler „Drahtdurchmesser“ im Versuch aus.'],
+  ['Sie wird halb so groß.',0,'Ein dickerer Draht hat weniger Widerstand, aber die Stromstärke ist hier gleich vorgegeben.']]),
  mc('lm1','lorentz','I','Auf welche Ladungen wirkt im Magnetfeld eine Kraft?',[
   ['nur auf bewegte Ladungen, deren Bewegung nicht parallel zu den Feldlinien ist',1,T`Richtig: \(F_L = q\cdot v\cdot B\) für \(v \perp B\). Für \(v = 0\) oder \(v \parallel B\) ist \(F_L = 0\).`],
   ['auf alle Ladungen, auch ruhende',0,'Auf ruhende Ladungen wirkt nur ein elektrisches Feld.'],
@@ -3290,6 +3997,35 @@ var GEN = [
     hints:[T`Stelle \(F_L = e\cdot v\cdot B\) nach \(v\) um.`,T`\(B = ${B}\cdot10^{-3}\,\mathrm{T}\)`],
     sol:[T`\(v = \frac{F_L}{e\cdot B} = \frac{${sx(F,3)}\,\mathrm{N}}{1{,}602\cdot10^{-19}\,\mathrm{C}\cdot ${B}\cdot10^{-3}\,\mathrm{T}} = ${sx(v*1e6,3)}\,${MSU}\)`],
     check:'Kontrolle: Elektronen aus einer Kanone mit einigen 100 V haben etwa 10⁷ m/s.'};}),
+ /* ---------- Lorentzkraft mit physikalischer Stromrichtung (Elektronenbewegung, linke Hand) ---------- */
+ G('l5','lorentz','II',function(){
+   var bk=pick(Object.keys(DV)),ek=pick(perp(bk)),fk=dkey(crs(DV[bk],DV[ek])),I=pick([2,3,4,5,6]),l=pick([4,5,8,10]),B=pick([50,80,100,150,200]),F=I*l*0.01*B*1e-3;
+   var hand='Richtung mit der linken Hand: Daumen = Bewegung der Elektronen '+DN[ek]+', Zeigefinger = Magnetfeld '+DN[bk]+', Mittelfinger = Kraft '+DN[fk]+'.';
+   return {dbg:{ek:ek,bk:bk,fk:fk},q:T`In einem Metalldraht fließt ein Elektronenstrom der Stärke \(I = ${I}\,\mathrm{A}\). Die Elektronen bewegen sich ${DN[ek]} (physikalische Stromrichtung). Ein Stück des Drahtes der Länge \(\ell = ${l}\,\mathrm{cm}\) liegt senkrecht zum Magnetfeld \(B = ${B}\,\mathrm{mT}\), das ${DN[bk]} zeigt. Berechne den Betrag der Kraft auf dieses Drahtstück in mN. Bestimme außerdem mit der linken Hand die Richtung der Kraft und vergleiche sie mit der Musterlösung.`,ans:F*1e3,unit:'mN',
+    diag:[{v:F*1e3/(B*1e-3),fb:'B fehlt in deiner Rechnung.'},{v:I*B*1e-3*1e3,fb:'Die Länge des Drahtstücks fehlt.'},{v:F,fb:'Das ist das Ergebnis in N. Gefragt ist mN: Mit 1000 multiplizieren.'}],
+    why:T`Die Kraft auf den Draht ist die Summe der Lorentzkräfte auf alle Elektronen: \(F = I\cdot\ell\cdot B\). Die Richtung steht senkrecht auf der Elektronenbewegung und dem Feld.`,
+    hints:[T`\(F = I\cdot\ell\cdot B\), \(\ell\) in m und \(B\) in T einsetzen.`,'Richtung: Für die Bewegung der Elektronen nimmst du die linke Hand. Daumen = Elektronenbewegung, Zeigefinger = Feld, Mittelfinger = Kraft.'],
+    sol:[T`\(F = I\cdot\ell\cdot B = ${I}\,\mathrm{A}\cdot ${tn(l*0.01,2)}\,\mathrm{m}\cdot ${tn(B*1e-3,3)}\,\mathrm{T} = ${sx(F,3)}\,\mathrm{N} = ${ts(F*1e3,3)}\,\mathrm{mN}\)`,hand],
+    check:'Kontrolle der Richtung: Die Kraft steht senkrecht auf der Elektronenbewegung und senkrecht auf dem Feld. Kehrt man die Elektronenbewegung um, kehrt sich die Kraft um.'};}),
+ G('l6','lorentz','II',function(){
+   var bk=pick(Object.keys(DV)),ek=pick(perp(bk)),fk=dkey(crs(DV[bk],DV[ek])),v=pick([1,2,3,5]),B=pick([0.5,1,2,5]),F=QS*v*1e6*B*1e-3;
+   var hand='Richtung mit der linken Hand (Elektron): Daumen = Bewegung '+DN[ek]+', Zeigefinger = Magnetfeld '+DN[bk]+', Mittelfinger = Kraft '+DN[fk]+'.';
+   return {dbg:{ek:ek,bk:bk,fk:fk},q:T`Ein Elektron fliegt mit \(v = ${v}\cdot10^{6}\,${MSU}\) ${DN[ek]} durch ein homogenes Magnetfeld mit \(B = ${tn(B,1)}\,\mathrm{mT}\), das ${DN[bk]} zeigt. Berechne den Betrag der Lorentzkraft in N (zum Beispiel 3,2e-16). Bestimme dann mit der linken Hand die Richtung der Kraft und vergleiche sie mit der Musterlösung.`,ans:F,unit:'N',
+    diag:[{v:QS*v*1e6*B,fb:T`Faktor 1000 zu groß: \(${tn(B,1)}\,\mathrm{mT} = ${tn(B,1)}\cdot10^{-3}\,\mathrm{T}\).`},{v:MES*v*1e6*B*1e-3,fb:'Du hast die Masse statt der Ladung eingesetzt.'},{v:QS*B*1e-3,fb:'Die Geschwindigkeit fehlt in deiner Rechnung.'}],
+    why:T`\(F_L = e\cdot v\cdot B\), weil \(v\) senkrecht auf \(B\) steht.`,
+    hints:[T`\(F_L = e\cdot v\cdot B\) mit \(e = 1{,}602\cdot10^{-19}\,\mathrm{C}\)`,'Für das Elektron als negative Ladung gilt die linke Hand, wenn der Daumen in Bewegungsrichtung zeigt.'],
+    sol:[T`\(F_L = e\,v\,B = 1{,}602\cdot10^{-19}\,\mathrm{C}\cdot ${v}\cdot10^{6}\,${MSU}\cdot ${tn(B,1)}\cdot10^{-3}\,\mathrm{T} = ${sx(F,3)}\,\mathrm{N}\)`,hand],
+    check:'Kontrolle: Die Kraft steht senkrecht auf der Bewegung. Sie ändert nur die Richtung des Elektrons, nicht seine Geschwindigkeit.'};}),
+ G('l7','lorentz','III',function(){
+   var bk=pick(Object.keys(DV)),ek=pick(perp(bk)),fk=dkey(crs(DV[bk],DV[ek])),I=pick([2,4,5]),l=pick([4,5,8,10]),B=pick([50,80,100,150,200]);
+   var n=8.5e28,A=1e-6,N=+(n*A*l*0.01/1e21).toPrecision(3),vd=+(I/(n*QS*A)*1e3).toPrecision(3),F=N*1e21*QS*vd*1e-3*B*1e-3,F1=QS*vd*1e-3*B*1e-3;
+   var hand='Richtung mit der linken Hand: Daumen = Driftbewegung der Elektronen '+DN[ek]+', Zeigefinger = Magnetfeld '+DN[bk]+', Mittelfinger = Kraft '+DN[fk]+'.';
+   return {dbg:{ek:ek,bk:bk,fk:fk},q:T`In einem Kupferdraht driften die Elektronen mit \(v_\mathrm{d} = ${tn(vd,3)}\,\tfrac{\mathrm{mm}}{\mathrm{s}}\) ${DN[ek]}. Ein Drahtstück liegt senkrecht zu einem Magnetfeld mit \(B = ${B}\,\mathrm{mT}\), das ${DN[bk]} zeigt. In diesem Stück befinden sich \(N = ${tn(N,3)}\cdot10^{21}\) bewegliche Elektronen. Berechne die gesamte Lorentzkraft auf alle diese Elektronen in mN und gib an, in welche Richtung sie wirkt.`,ans:F*1e3,unit:'mN',
+    diag:[{v:F1,fb:'Das ist die Kraft auf ein einzelnes Elektron in N. Multipliziere mit der Anzahl N.'},{v:F*1e3*1e3,fb:T`\(v_\mathrm{d}\) muss in \(\tfrac{\mathrm{m}}{\mathrm{s}}\) eingesetzt werden: \(1\,\tfrac{\mathrm{mm}}{\mathrm{s}} = 10^{-3}\,\tfrac{\mathrm{m}}{\mathrm{s}}\).`},{v:F*1e-3,fb:'Das Ergebnis ist zu klein: Rechne alle Größen in SI-Einheiten und gib das Ergebnis in mN an.'}],
+    why:T`Auf jedes Elektron wirkt \(F_1 = e\cdot v_\mathrm{d}\cdot B\). Auf alle \(N\) Elektronen wirkt \(F = N\cdot e\cdot v_\mathrm{d}\cdot B\). Das ist dieselbe Kraft wie \(F = I\cdot\ell\cdot B\).`,
+    hints:[T`Erst die Kraft auf ein Elektron: \(F_1 = e\cdot v_\mathrm{d}\cdot B\).`,T`Dann mit der Anzahl multiplizieren: \(F = N\cdot F_1\).`],
+    sol:[T`\(F_1 = e\cdot v_\mathrm{d}\cdot B = 1{,}602\cdot10^{-19}\,\mathrm{C}\cdot ${tn(vd,3)}\cdot10^{-3}\,${MSU}\cdot ${tn(B*1e-3,3)}\,\mathrm{T} = ${sx(F1,3)}\,\mathrm{N}\)`,T`\(F = N\cdot F_1 = ${tn(N,3)}\cdot10^{21}\cdot ${sx(F1,3)}\,\mathrm{N} = ${sx(F,3)}\,\mathrm{N} = ${ts(F*1e3,3)}\,\mathrm{mN}\)`,hand],
+    check:T`Kontrolle: Bei \(I = ${I}\,\mathrm{A}\) und \(\ell = ${l}\,\mathrm{cm}\) liefert \(F = I\cdot\ell\cdot B = ${ts(I*l*0.01*B*1e-3*1e3,3)}\,\mathrm{mN}\) fast denselben Wert (kleine Abweichung durch Rundung).`};}),
  /* ---------- Kreisbahn ---------- */
  G('k1','kreis','II',function(){
    var v=pick([1,2,3,4,5]),B=pick([0.5,1,1.5,2]),r=MES*v*1e6/(QS*B*1e-3);
@@ -3507,6 +4243,15 @@ function picLorentz(bk, vk, kind, q) {
   }
   return svgWrap(s);
 }
+/* Leiter im Querschnitt bzw. in der Ebene, mit der Bewegungsrichtung der ELEKTRONEN (blau) und Punkt P */
+function picWireEl(ek, pk) {
+  var s = '', cu = '#e8a36a', eb = '#46b4ff', v = DV[ek], p = DV[pk];
+  if (v[2]) s += '<circle cx="150" cy="90" r="16" fill="#5a3a1c" stroke="' + cu + '" stroke-width="2"/>' + svgSym(150, 90, 10, v[2] > 0, eb) + '<text x="176" y="72" fill="' + eb + '" font-size="15" font-family="Arial" font-weight="700">e⁻</text>';
+  else s += '<line x1="' + (150 - v[0] * 130) + '" y1="' + (90 + v[1] * 80) + '" x2="' + (150 + v[0] * 130) + '" y2="' + (90 - v[1] * 80) + '" stroke="' + cu + '" stroke-width="7" stroke-linecap="round"/>' + svgArrow(150 - v[0] * 30, 90 + v[1] * 30, 150 + v[0] * 40, 90 - v[1] * 40, eb, 3, 'e⁻');
+  var px = 150 + p[0] * 80, py = 90 - p[1] * 62;
+  s += '<circle cx="' + px + '" cy="' + py + '" r="7" fill="#ffd24a"/><text x="' + (px + 12) + '" y="' + (py - 10) + '" fill="#ffd24a" font-size="15" font-family="Arial" font-weight="700">P</text>';
+  return svgWrap(s);
+}
 function picWire(ik, pk) {
   var s = '', cu = '#e8a36a', v = DV[ik], p = DV[pk];
   if (v[2]) s += '<circle cx="150" cy="90" r="16" fill="#5a3a1c" stroke="' + cu + '" stroke-width="2"/>' + svgSym(150, 90, 10, v[2] > 0, '#ffe2c4') + '<text x="176" y="72" fill="' + cu + '" font-size="15" font-family="Arial" font-weight="700">I</text>';
@@ -3526,9 +4271,67 @@ function picRing(app, pole, slit) {
   s += '<text x="225" y="150" fill="#b7c6d8" font-size="12" font-family="Arial" text-anchor="middle">' + (slit ? 'Ring mit Schlitz' : 'geschlossener Ring') + '</text>';
   return svgWrap(s);
 }
+/* Bilder fuer die Lorentzkraft-Richtungsaufgaben r4 und r5 */
+function picElWire(bk, ek) {
+  var s = svgField(bk), v = DV[ek], cu = '#e8a36a', eb = '#46b4ff';
+  if (v[2]) s += '<circle cx="150" cy="90" r="16" fill="#5a3a1c" stroke="' + cu + '" stroke-width="2"/>' + svgSym(150, 90, 10, v[2] > 0, eb) + '<text x="176" y="72" fill="' + eb + '" font-size="15" font-family="Arial" font-weight="700">e⁻</text>';
+  else s += '<line x1="' + (150 - v[0] * 110) + '" y1="' + (90 + v[1] * 75) + '" x2="' + (150 + v[0] * 110) + '" y2="' + (90 - v[1] * 75) + '" stroke="' + cu + '" stroke-width="7" stroke-linecap="round"/>' + svgArrow(150 - v[0] * 25, 90 + v[1] * 25, 150 + v[0] * 35, 90 - v[1] * 35, eb, 3, 'e⁻');
+  return svgWrap(s);
+}
+function picForce(bk, fk, kind, q) {
+  var s = svgField(bk), f = DV[fk], fc = '#ff9a4c', body = kind === 'leiter' ? '#5a3a1c' : (q > 0 ? '#ff6954' : '#46b4ff');
+  if (f[2]) s += '<circle cx="150" cy="90" r="14" fill="' + body + '" stroke="#e8a36a" stroke-width="2"/>' + svgSym(150, 90, 22, f[2] > 0, fc) + '<text x="186" y="66" fill="' + fc + '" font-size="15" font-family="Arial" font-weight="700">F</text>';
+  else s += '<circle cx="150" cy="90" r="13" fill="' + body + '" stroke="#e8a36a" stroke-width="2"/>' + svgArrow(150 + f[0] * 16, 90 - f[1] * 16, 150 + f[0] * 70, 90 - f[1] * 70, fc, 3.5, 'F');
+  if (kind !== 'leiter') s += '<text x="150" y="95" fill="#08101c" font-size="17" font-family="Arial" font-weight="700" text-anchor="middle">' + (q > 0 ? '+' : '−') + '</text>';
+  return svgWrap(s);
+}
 var DMC = [
+ { id: 'r4', kind: 'dmc', topic: 'lorentz', ab: 'II', make: function () {
+   /* Angegeben ist die Bewegung der ELEKTRONEN: erst in die technische Stromrichtung umdenken */
+   var bk = pick(Object.keys(DV)), ek = pick(perp(bk)), ik = neg(ek), fk = dkey(crs(DV[ik], DV[bk]));
+   return { q: 'In einem Metalldraht ist die Bewegungsrichtung der Elektronen eingezeichnet (physikalische Stromrichtung). Der Draht liegt im Magnetfeld B. In welche Richtung wirkt die Kraft auf den Draht?',
+     pic: picElWire(bk, ek),
+     opts: [[DN[fk], 1, 'Richtig. Linke Hand: Daumen = Bewegung der Elektronen ' + DN[ek] + ', Zeigefinger = Magnetfeld ' + DN[bk] + ', Mittelfinger = Kraft ' + DN[fk] + '.'],
+       [DN[neg(fk)], 0, 'Das ist die Gegenrichtung. Vermutlich hast du die rechte Hand benutzt. Für die Bewegung der Elektronen gilt die linke Hand.'],
+       [DN[ek], 0, 'Die Kraft wirkt nicht entlang des Drahtes. Sie steht senkrecht auf Strom und Feld.'],
+       [DN[bk], 0, 'Die Kraft zeigt nicht entlang der Feldlinien. Sie steht senkrecht auf ihnen.']] };
+ } },
+ { id: 'r5', kind: 'dmc', topic: 'lorentz', ab: 'III', make: function () {
+   /* Umkehraufgabe: F und B sind gegeben, gesucht ist Strom- bzw. Bewegungsrichtung */
+   var kind = Math.random() < 0.4 ? 'leiter' : 'teilchen', q = kind === 'leiter' ? -1 : pick([1, -1]);
+   var bk = pick(Object.keys(DV)), fk = pick(perp(bk)), f = DV[fk], vk = dkey(crs(DV[bk], [f[0] * q, f[1] * q, f[2] * q]));
+   var who = kind === 'leiter' ? 'Auf einen geraden Leiter im Magnetfeld B wirkt die eingezeichnete Kraft F. In welche Richtung bewegen sich die Elektronen im Leiter (physikalische Stromrichtung)?' : 'Auf ' + (q > 0 ? 'ein Proton' : 'ein Elektron') + ' im Magnetfeld B wirkt im eingezeichneten Moment die Kraft F. In welche Richtung bewegt es sich?';
+   var hand = kind === 'leiter' ? 'Linke Hand: Der Zeigefinger zeigt in Feldrichtung, der Mittelfinger in Kraftrichtung. Dann zeigt der Daumen die Bewegung der Elektronen.' : q > 0 ? 'Rechte Hand: Zeigefinger in Feldrichtung, Mittelfinger in Kraftrichtung, der Daumen zeigt die Bewegungsrichtung.' : 'Linke Hand für das Elektron: Zeigefinger in Feldrichtung, Mittelfinger in Kraftrichtung, der Daumen zeigt die Bewegungsrichtung.';
+   return { dbg: { bk: bk, fk: fk, vk: vk, q: q }, q: who, pic: picForce(bk, fk, kind, q),
+     opts: [[DN[vk], 1, 'Richtig. ' + hand],
+       [DN[neg(vk)], 0, kind === 'leiter' ? 'Das ist die Gegenrichtung. Für die Bewegung der Elektronen gilt die linke Hand.' : q > 0 ? 'Das wäre die Bewegung eines negativen Teilchens. Für das Proton gilt die rechte Hand.' : 'Das wäre die Richtung für eine positive Ladung. Für das Elektron nimmst du die linke Hand, der Daumen zeigt dann genau in die Gegenrichtung.'],
+       [DN[fk], 0, 'Die Kraft zeigt nicht in Bewegungs- oder Stromrichtung. Sie steht senkrecht darauf.'],
+       [DN[bk], 0, 'Läuft der Strom parallel zum Feld, wirkt gar keine Kraft. Hier wirkt aber eine.']] };
+ } },
+ { id: 'r6', kind: 'dmc', topic: 'lorentz', ab: 'II', make: function () {
+   /* Umlaufsinn: im Uhrzeigersinn genau dann, wenn q * B_z > 0 */
+   var bk = pick(['z', '-z']), q = pick([1, -1]), vk = pick(['x', '-x', 'y', '-y']), cw = q * DV[bk][2] > 0, fk = dkey(crs(DV[vk], DV[bk]).map(function (a) { return a * q; }));
+   var oc = 'im Uhrzeigersinn', ocn = 'gegen den Uhrzeigersinn';
+   return { q: (q > 0 ? 'Ein Proton' : 'Ein Elektron') + ' bewegt sich in der Zeichenebene mit der Geschwindigkeit v in ein homogenes Magnetfeld B, das senkrecht zur Zeichenebene steht. Wie läuft es auf seiner Kreisbahn um?',
+     pic: picLorentz(bk, vk, 'teilchen', q),
+     opts: [[cw ? oc : ocn, 1, 'Richtig. Zu Beginn zeigt die Kraft ' + DN[fk] + ' (' + (q > 0 ? 'rechte' : 'linke') + ' Hand: Daumen v, Zeigefinger B). Die Kraft zeigt immer zur Kreismitte, deshalb biegt die Bahn ' + (cw ? 'nach rechts' : 'nach links') + ' ab: ' + (cw ? oc : ocn) + '.'],
+       [cw ? ocn : oc, 0, 'Das ist der umgekehrte Umlaufsinn. Prüfe die Hand: Für positive Ladungen die rechte, für Elektronen die linke. Bestimme damit die Kraftrichtung am Anfang, sie zeigt zur Kreismitte.'],
+       ['geradlinig weiter', 0, 'Die Lorentzkraft wirkt senkrecht zur Bewegung und lenkt das Teilchen ab. Es bewegt sich auf einem Kreis.'],
+       ['Es wird beschleunigt und wird immer schneller.', 0, 'Die Lorentzkraft verrichtet keine Arbeit. Der Betrag der Geschwindigkeit bleibt gleich, nur die Richtung ändert sich.']] };
+ } },
+ { id: 'r7', kind: 'dmc', topic: 'lorentz', ab: 'II', make: function () {
+   /* Was ändert sich, wenn Strom und/oder Magnet umgekehrt werden? */
+   var bk = pick(Object.keys(DV)), ek = pick(perp(bk)), fk = dkey(crs(DV[bk], DV[ek])), m = pick(['strom', 'magnet', 'beides']), same = m === 'beides', nk = same ? fk : neg(fk);
+   var txt = m === 'strom' ? 'Jetzt wird nur die Stromrichtung umgekehrt: Die Elektronen bewegen sich in die Gegenrichtung.' : m === 'magnet' ? 'Jetzt werden nur die Magnetpole vertauscht, das Feld zeigt in die Gegenrichtung.' : 'Jetzt werden die Stromrichtung umgekehrt und die Magnetpole vertauscht.';
+   return { dbg: { bk: bk, ek: ek, fk: fk, nk: nk, m: m }, q: 'Auf einen Draht im Magnetfeld (Bild: Bewegungsrichtung der Elektronen) wirkt zunächst die Kraft ' + DN[fk] + '. ' + txt + ' Wohin zeigt die Kraft danach?',
+     pic: picElWire(bk, ek),
+     opts: [[DN[nk], 1, same ? 'Richtig: Jede Umkehr allein dreht die Kraft um, beide zusammen heben sich auf. Die Kraft zeigt wie vorher ' + DN[fk] + '.' : 'Richtig: Eine einzelne Umkehr (Strom oder Feld) dreht die Kraft um. Sie zeigt jetzt ' + DN[nk] + '.'],
+       [DN[neg(nk)], 0, same ? 'Beide Umkehrungen heben sich auf, die Kraft bleibt gleich. Zwei Minuszeichen ergeben ein Plus.' : 'Eine einzelne Umkehr dreht die Kraft um. Sie bleibt nicht gleich.'],
+       ['Es wirkt keine Kraft mehr.', 0, 'Der Leiter liegt weiter senkrecht im Feld, durch ihn fließt Strom. Die Kraft hat nur eine andere Richtung oder bleibt.'],
+       [DN[bk], 0, 'Die Kraft zeigt nie entlang der Feldlinien. Sie steht senkrecht auf Strom und Feld.']] };
+ } },
  { id: 'r1', kind: 'dmc', topic: 'lorentz', ab: 'II', make: function () {
-   var kind = Math.random() < 0.35 ? 'leiter' : 'teilchen', q = kind === 'leiter' ? 1 : pick([1, -1]);
+   var kind = 'teilchen', q = pick([1, -1]);
    var bk = pick(Object.keys(DV)), vk = pick(perp(bk)), f = crs(DV[vk], DV[bk]); f = [f[0] * q, f[1] * q, f[2] * q];
    var fk = dkey(f), who = kind === 'leiter' ? 'den Leiter' : (q > 0 ? 'das Proton' : 'das Elektron');
    var hand = kind === 'leiter' ? T`Rechte Hand: Daumen in technische Stromrichtung, Zeigefinger in Feldrichtung (von N nach S), der Mittelfinger zeigt die Kraft.` : q > 0 ? 'Rechte Hand: Daumen in Bewegungsrichtung, Zeigefinger in Feldrichtung, der Mittelfinger zeigt die Kraft.' : 'Linke Hand für das Elektron: Daumen in Bewegungsrichtung, Zeigefinger in Feldrichtung, der Mittelfinger zeigt die Kraft.';
@@ -3538,23 +4341,23 @@ var DMC = [
      opts: [[DN[fk], 1, 'Richtig. ' + hand], [DN[neg(fk)], 0, wrongSign], [DN[vk], 0, kind === 'leiter' ? 'Die Kraft wirkt nicht entlang des Leiters. Sie steht senkrecht auf Strom und Feld.' : 'Die Lorentzkraft wirkt nie in Bewegungsrichtung. Sie steht senkrecht auf v und B und lenkt nur ab.'], [DN[bk], 0, 'Die Kraft im Magnetfeld zeigt nicht entlang der Feldlinien. Sie steht senkrecht auf ihnen, anders als beim elektrischen Feld.']] };
  } },
  { id: 'r3', kind: 'dmc', topic: 'bfeld', ab: 'II', make: function () {
-   var ik, pk, opts;
+   var ek, ik, pk, opts;
    if (Math.random() < 0.5) {
-     ik = pick(['x', '-x', 'y', '-y']); pk = pick(perp(ik).filter(function (k) { return k !== 'z' && k !== '-z'; }));
+     ek = pick(['x', '-x', 'y', '-y']); ik = neg(ek); pk = pick(perp(ek).filter(function (k) { return k !== 'z' && k !== '-z'; }));
      var b = dkey(crs(DV[ik], DV[pk]));
-     opts = [[DN[b], 1, 'Richtig: Daumen der rechten Hand in Stromrichtung, die gekrümmten Finger zeigen auf dieser Seite ' + (b === 'z' ? 'aus der Ebene heraus.' : 'in die Ebene hinein.')],
-       [DN[neg(b)], 0, 'Das ist die Gegenrichtung. Nimm die rechte Hand: Daumen in technische Stromrichtung, die Finger zeigen den Umlaufsinn der Feldlinien.'],
-       ['parallel zum Strom ' + DN[ik], 0, 'Die Feldlinien umkreisen den Leiter. Sie verlaufen nicht entlang des Stroms.'],
+     opts = [[DN[b], 1, 'Richtig: Daumen der linken Hand in Bewegungsrichtung der Elektronen, die gekrümmten Finger zeigen auf dieser Seite ' + (b === 'z' ? 'aus der Ebene heraus.' : 'in die Ebene hinein.')],
+       [DN[neg(b)], 0, 'Das ist die Gegenrichtung. Nimm die linke Hand: Daumen in Bewegungsrichtung der Elektronen, die Finger zeigen den Umlaufsinn der Feldlinien.'],
+       ['parallel zur Elektronenbewegung ' + DN[ek], 0, 'Die Feldlinien umkreisen den Leiter. Sie verlaufen nicht entlang der Elektronenbewegung.'],
        ['vom Leiter weg zum Punkt P hin', 0, 'Magnetische Feldlinien eines Leiters sind Kreise. Sie zeigen nicht vom Leiter weg wie das elektrische Feld einer Ladung.']];
    } else {
-     ik = pick(['z', '-z']); pk = pick(['x', '-x', 'y', '-y']);
+     ek = pick(['z', '-z']); ik = neg(ek); pk = pick(['x', '-x', 'y', '-y']);
      var b2 = dkey(crs(DV[ik], DV[pk]));
-     opts = [[DN[b2], 1, 'Richtig: Die Feldlinien sind Kreise um den Leiter. Rechte Hand mit dem Daumen ' + (ik === 'z' ? 'aus der Ebene heraus: Die Finger kreisen gegen den Uhrzeigersinn.' : 'in die Ebene hinein: Die Finger kreisen im Uhrzeigersinn.')],
-       [DN[neg(b2)], 0, 'Das ist der falsche Umlaufsinn. Strom aus der Ebene heraus: gegen den Uhrzeigersinn. Strom in die Ebene hinein: im Uhrzeigersinn.'],
+     opts = [[DN[b2], 1, 'Richtig: Die Feldlinien sind Kreise um den Leiter. Linke Hand mit dem Daumen ' + (ek === 'z' ? 'aus der Ebene heraus: Die Finger kreisen im Uhrzeigersinn.' : 'in die Ebene hinein: Die Finger kreisen gegen den Uhrzeigersinn.')],
+       [DN[neg(b2)], 0, 'Das ist der falsche Umlaufsinn. Elektronen aus der Ebene heraus: im Uhrzeigersinn. Elektronen in die Ebene hinein: gegen den Uhrzeigersinn.'],
        [DN[pk], 0, 'Magnetische Feldlinien zeigen nicht vom Leiter weg. Sie umkreisen ihn.'],
        [DN[neg(pk)], 0, 'Magnetische Feldlinien zeigen nicht zum Leiter hin. Sie umkreisen ihn.']];
    }
-   return { q: 'Durch den Leiter fließt Strom in der eingezeichneten technischen Stromrichtung. In welche Richtung zeigt das Magnetfeld im Punkt P?', pic: picWire(ik, pk), opts: opts };
+   return { dbg: { ek: ek, pk: pk }, q: 'Im Leiter ist die Bewegungsrichtung der Elektronen (physikalische Stromrichtung) eingezeichnet. In welche Richtung zeigt das Magnetfeld im Punkt P?', pic: picWireEl(ek, pk), opts: opts };
  } },
  { id: 'r2', kind: 'dmc', topic: 'anwend', ab: 'II', make: function () {
    var app = Math.random() < 0.55, pole = pick(['N', 'S']), slit = Math.random() < 0.25;
@@ -3801,7 +4604,7 @@ var POES = {
     opts: ['keine', 'die größte Spannung', 'eine konstante Spannung ungleich null', 'eine langsam steigende Spannung'], c: 0,
     why: { 1: 'Der Fluss ist dann zwar am größten, aber er ändert sich nicht.', 2: 'Eine konstante Spannung gibt es beim Eintauchen und beim Austreten, wenn sich die Fläche im Feld gleichmäßig ändert.', 3: 'Solange die Schleife ganz im Feld ist, ändert sich der Fluss überhaupt nicht.' },
     act: 'Wähle „Fläche (Schleife bewegt)“ und tippe auf „Start“. Beobachte die beiden Diagramme, besonders während die Schleife ganz im violetten Feld ist.',
-    expl: T`Beim Eintauchen steigt \(\Phi\) gleichmäßig, die Spannung ist konstant. Ganz im Feld bleibt \(\Phi\) konstant, also ist \(U_\text{ind} = -n\cdot\Phi'(t) = 0\). Beim Austreten sinkt \(\Phi\), die Spannung kehrt ihr Vorzeichen um. Achte auch auf den orangefarbenen Induktionsstrom: Er dreht beim Austreten seine Richtung.` },
+    expl: T`Beim Eintauchen steigt \(\Phi\) gleichmäßig, die Spannung ist konstant. Ganz im Feld bleibt \(\Phi\) konstant, also ist \(U_\text{ind} = -n\cdot\Phi'(t) = 0\). Beim Austreten sinkt \(\Phi\), die Spannung kehrt ihr Vorzeichen um. Achte auch auf die orangefarbenen Pfeile für die Bewegung der Elektronen im Ring: Sie drehen beim Austreten ihre Richtung.` },
   m8: { q: 'Die Drehfrequenz des Generators wird verdoppelt. Was passiert mit der Scheitelspannung?',
     opts: ['Sie verdoppelt sich.', 'Sie bleibt gleich, nur die Frequenz ändert sich.', 'Sie vervierfacht sich.', 'Sie halbiert sich.'], c: 0,
     why: { 1: 'Bei schnellerer Drehung ändert sich der Fluss schneller. Die induzierte Spannung hängt von der Änderungsrate ab.', 2: T`\(\hat U = n\,B\,A\,\omega\) ist proportional zu \(\omega\), nicht zu \(\omega^2\).`, 3: 'Schnellere Drehung bedeutet mehr Spannung, nicht weniger.' },
@@ -3867,8 +4670,8 @@ var LZ = {
   m1: [T`Ich kann \(E = \frac{F}{q}\) und \(E = \frac{U}{d}\) anwenden und die Kraftrichtung auf positive und negative Ladungen angeben.`, 'Ich kann begründen, warum das Feld im Plattenkondensator homogen ist, und weiß, wo das nicht mehr gilt.', T`Ich kann das Potenzial an einem Ort angeben und mit \(W = q\cdot U\) rechnen.`],
   m2: [T`Ich kann die Geschwindigkeit nach dem Längsfeld mit \(e\,U_B = \frac12 m v^2\) berechnen.`, 'Ich kann begründen, warum die Bahn im Querfeld eine Parabel ist.', T`Ich kann die Ablenkung \(y = \frac{U_y\,\ell^2}{4\,d\,U_B}\) berechnen und begründen, warum sie nicht von q und m abhängt.`, 'Ich kann den Aufbau der Braunschen Röhre beschreiben und erklären, wie ein Oszilloskop mit der Kippspannung einen Spannungsverlauf sichtbar macht.'],
   m3: [T`Ich kann \(C = \frac{Q}{U}\), \(C = \varepsilon_0\varepsilon_r\frac{A}{d}\) und \(W = \frac12 C U^2\) anwenden.`, T`Ich kann Lade- und Entladekurven mit \(\tau = R\cdot C\) beschreiben und berechnen.`, 'Ich kann erklären, warum der Ladestrom abnimmt.'],
-  m4: ['Ich kann die Feldlinienbilder von Stab- und Hufeisenmagnet skizzieren und erklären, wohin eine Kompassnadel zeigt.', 'Ich kann die Feldlinienbilder von geradem Leiter und Spule skizzieren und die Rechte-Faust-Regel anwenden.', T`Ich kann \(B = \mu_0\,\frac{n\,I}{\ell}\) anwenden und erklären, wovon B abhängt und wovon nicht.`, 'Ich kann beschreiben, wie man B mit einer Hallsonde misst.'],
-  m5: [T`Ich kann \(F = I\cdot\ell\cdot B\) anwenden und B über diese Kraft definieren.`, 'Ich kann mit der Drei-Finger-Regel die Kraftrichtung auf Leiter, positive und negative Ladungen bestimmen.', T`Ich kann \(F_L = q\,v\,B\) herleiten und begründen, warum die Lorentzkraft keine Arbeit verrichtet.`],
+  m4: ['Ich kann die Feldlinienbilder von Stab- und Hufeisenmagnet skizzieren und erklären, wohin eine Kompassnadel zeigt.', 'Ich kann die Feldlinienbilder von geradem Leiter und Spule skizzieren und die Linke-Faust-Regel anwenden.', T`Ich kann \(B = \mu_0\,\frac{n\,I}{\ell}\) anwenden und erklären, wovon B abhängt und wovon nicht.`, 'Ich kann beschreiben, wie man B mit einer Hallsonde misst.'],
+  m5: [T`Ich kann \(F = I\cdot\ell\cdot B\) anwenden und B über diese Kraft definieren.`, 'Ich kann mit der Linke-Hand-Regel die Kraftrichtung auf bewegte Elektronen und auf einen Leiter bestimmen und erklären, wie sie sich für positive Ladungen ändert.', T`Ich kann \(F_L = q\,v\,B\) herleiten und begründen, warum die Lorentzkraft keine Arbeit verrichtet.`],
   m6: [T`Ich kann aus \(e\,v\,B = \frac{m v^2}{r}\) den Bahnradius berechnen.`, T`Ich kann \(\frac{e}{m} = \frac{2\,U_B}{B^2 r^2}\) herleiten und aus Messwerten bestimmen.`, 'Ich kann begründen, warum die Umlaufdauer nicht von der Geschwindigkeit abhängt.'],
   m7: [T`Ich kann den magnetischen Fluss \(\Phi = B\cdot A\) berechnen.`, T`Ich kann das Induktionsgesetz \(U_\text{ind} = -n\cdot\Phi'(t)\) für Flächen- und Flussdichteänderung anwenden.`, T`Ich kann aus einem \(\Phi\)-\(t\)-Diagramm das \(U\)-\(t\)-Diagramm ableiten.`],
   m8: ['Ich kann die Lenzsche Regel anwenden und mit der Energieerhaltung begründen.', T`Ich kann die Wechselspannung eines Generators erklären und \(\hat U = n\,B\,A\,\omega\) berechnen.`, 'Ich kann mit den Übersetzungsverhältnissen des idealen Transformators rechnen und die Hochspannungsübertragung begründen.', 'Ich kann die Einschaltverzögerung durch Selbstinduktion erklären.'],
@@ -3903,8 +4706,8 @@ function updateProgress() {
 var MT = {
   m1: ['em1', 'e1', 'em2', 'e3', 'e2', 'em5', 'e5', 't1'],
   m2: ['pm1', 'p1', 'pm2', 'p2', 'pm4', 'p3', 'pm6', 'pm8', 'pm7', 't2'],
-  m4: ['bm7', 'bm1', 'b1', 'bm8', 'bm3', 'r3', 'b3', 'bm6', 'b4', 't4'],
-  m5: ['lm1', 'l1', 'r1', 'l2', 'lm4', 'l3', 'lm3', 't5'],
+  m4: ['bm7', 'bm1', 'b1', 'bm8', 'bm3', 'bm9', 'r3', 'b3', 'bm6', 'b4', 't4'],
+  m5: ['lm1', 'l1', 'r1', 'l5', 'r4', 'l2', 'r7', 'lm4', 'lm6', 'r5', 'l3', 'l6', 'r6', 'lm3', 'l7', 't5'],
   m6: ['km1', 'k1', 'km3', 'k2', 'km4', 'k3', 't6'],
   m7: ['im1', 'i1', 'im2', 'i2', 'i3', 'im5', 'i4', 't7'],
   m8: ['am1', 'r2', 'a1', 'a2', 'am3', 'a3', 'a4', 't8', 't9'],
@@ -4064,7 +4867,10 @@ function activate(idx, scroll) {
   var m = MODS[idx];
   sec = document.getElementById(m.id);
   if (m.cfg) {
-    if (m.id === 'm4' && !extraSims.m4) { try { extraSims.m4 = new Sim(sec.querySelector('[data-stage="m4p"]'), M4P); } catch (e) { var eb = $('#errBar'); if (eb) { eb.hidden = false; eb.textContent = 'Fehler beim Aufbau des Versuchs Dauermagnete: ' + e.message; } } }
+    if (m.id === 'm5' && !extraSims.m5v) { try { extraSims.m5v = new Sim(sec.querySelector('[data-stage="m5v"]'), M5V); extraSims.m5v.owner = 'm5'; } catch (e) { var ev = $('#errBar'); if (ev) { ev.hidden = false; ev.textContent = 'Fehler beim Aufbau des virtuellen Experiments: ' + e.message; } } }
+    if (m.id === 'm5' && !extraSims.m5) { try { extraSims.m5 = new Sim(sec.querySelector('[data-stage="m5h"]'), M5H); extraSims.m5.owner = 'm5'; } catch (e) { var eh = $('#errBar'); if (eh) { eh.hidden = false; eh.textContent = 'Fehler beim Aufbau der Hand-Regeln: ' + e.message; } } }
+    if (m.id === 'm4' && !extraSims.m4v) { try { extraSims.m4v = new Sim(sec.querySelector('[data-stage="m4v"]'), M4V); extraSims.m4v.owner = 'm4'; } catch (e) { var e4 = $('#errBar'); if (e4) { e4.hidden = false; e4.textContent = 'Fehler beim Aufbau des Spulenversuchs: ' + e.message; } } }
+    if (m.id === 'm4' && !extraSims.m4) { try { extraSims.m4 = new Sim(sec.querySelector('[data-stage="m4p"]'), M4P); extraSims.m4.owner = 'm4'; } catch (e) { var eb = $('#errBar'); if (eb) { eb.hidden = false; eb.textContent = 'Fehler beim Aufbau des Versuchs Dauermagnete: ' + e.message; } } }
     if (!stages[idx]) { try { stages[idx] = new Sim(sec.querySelector('[data-stage="' + m.id + '"]'), m.cfg); } catch (e) { var b = $('#errBar'); if (b) { b.hidden = false; b.textContent = 'Fehler beim Aufbau des Versuchs: ' + e.message + '. Bitte der Lehrkraft Bescheid geben.'; } } }
     else stages[idx].resize();
   }
@@ -4098,8 +4904,7 @@ var lastT = 0;
 function loop(t) {
   var dt = lastT ? Math.min(0.05, (t - lastT) / 1000) : 0.016; lastT = t;
   if (hero) { var r = hero.el.getBoundingClientRect(); if (r.bottom > 0 && r.top < window.innerHeight) hero.step(); }
-  var ex = cur >= 0 ? extraSims[MODS[cur].id] : null;
-  if (ex) { var er = ex.wrap.getBoundingClientRect(); if (er.bottom > 0 && er.top < window.innerHeight) { try { ex.tick(dt); } catch (e) { } } }
+  if (cur >= 0) for (var xk in extraSims) { var ex = extraSims[xk]; if (ex && ex.owner === MODS[cur].id) { var er = ex.wrap.getBoundingClientRect(); if (er.bottom > 0 && er.top < window.innerHeight) { try { ex.tick(dt); } catch (e) { } } } }
   if (cur >= 0 && stages[cur]) {
     try { stages[cur].tick(dt); } catch (e) { var b = $('#errBar'); if (b && !b._shown) { b._shown = 1; b.hidden = false; b.textContent = 'Fehler in der Simulation: ' + e.message + '. Bitte der Lehrkraft Bescheid geben.'; } }
   }
